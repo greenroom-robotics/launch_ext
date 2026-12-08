@@ -1,12 +1,9 @@
 name: Tag & Release
+
 on:
   workflow_dispatch:
-    inputs:
-      package:
-        type: choice
-        description: 'If not specified, all packages will be released.'
-        options:
-          - launch_ext
+
+concurrency: release
 
 permissions:
   contents: write
@@ -15,21 +12,18 @@ permissions:
 
 jobs:
   release:
-    permissions:
-      contents: write
-      pull-requests: write
-      id-token: write
-    uses: greenroom-robotics/ros_semantic_release_action/.github/workflows/deb-pixi-release.yml@main
-    with:
-      package: ${{ inputs.package }}
-      package_dir: .
-      build_iron: true
-      changelog: false
-      ros_distro: kilted
-    secrets:
-      token: ${{ secrets.API_TOKEN_GITHUB }}
-      gh-app-client-id: ${{ secrets.GH_APP_CLIENT_ID }}
-      gh-app-private-key: ${{ secrets.GH_APP_PRIVATE_KEY }}
-      azure-client-id: ${{ secrets.AZURE_CLIENT_ID }}
-      azure-tenant-id: ${{ secrets.AZURE_TENANT_ID }}
-      azure-subscription-id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
+    runs-on: runs-on=${{ github.run_id }}/runner=2cpu-linux-x64
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+
+      - uses: greenroom-robotics/mise/.github/actions/release@v9
+        with:
+          package-dir: .
+          changelog: false
+          gh-app-client-id: ${{ secrets.GH_APP_CLIENT_ID }}
+          gh-app-private-key: ${{ secrets.GH_APP_PRIVATE_KEY }}
+          azure-client-id: ${{ secrets.AZURE_CLIENT_ID }}
+          azure-tenant-id: ${{ secrets.AZURE_TENANT_ID }}
+          azure-subscription-id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
