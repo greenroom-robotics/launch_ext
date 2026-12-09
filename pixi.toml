@@ -14,7 +14,7 @@ extras = ["test"] # folds the test extra into the default env
 
 [package]
 name        = "launch_ext"
-version     = "2.1.2"
+version     = "2.1.3"
 description = "Some extras for launch tooling."
 license     = "MIT"
 authors     = ["Russ Webber <russ.webber@greenroomrobotics.com>"]
