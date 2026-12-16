@@ -153,7 +153,7 @@ class MakeUSBDeviceNodesFromPortPath(Action):
 
         # This class appears to be incomplete - it doesn't define target_node
         # This should be fixed by adding a target_node parameter to __init__
-        launch.logging.get_logger("launch.user").warn(
+        launch.logging.get_logger("launch.user").warning(
             "MakeUSBDeviceNodesFromPortPath is incomplete - missing target_node parameter"
         )
 

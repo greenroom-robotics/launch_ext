@@ -34,7 +34,7 @@ def get_repo_info(context: LaunchContext, path: SomeSubstitutionsType) -> None:
             f"Repository Info | Path: {path.absolute()}, Branch: {repo.active_branch.name}, Commit: {repo.head.object.hexsha + (' (dirty)' if repo.is_dirty() else '')}"
         )
     except Exception as e:
-        launch.logging.get_logger("launch.user").warn(
+        launch.logging.get_logger("launch.user").warning(
             f"Error getting git repo info at {path.absolute()}: {e}"
         )
 
@@ -61,7 +61,7 @@ def verify_repo_is_clean(
         repo = git.Repo(path, search_parent_directories=True)
         if repo.is_dirty():
             if pass_on_failure:
-                launch.logging.get_logger("launch.user").warn(
+                launch.logging.get_logger("launch.user").warning(
                     f"Git repo at {path.absolute()} is dirty"
                 )
             else:
@@ -71,7 +71,7 @@ def verify_repo_is_clean(
                 f"Git repo at {path.absolute()} is clean."
             )
     except Exception as e:
-        launch.logging.get_logger("launch.user").warn(
+        launch.logging.get_logger("launch.user").warning(
             f"Error getting git repo info at {path.absolute()}: {e}"
         )
         if not pass_on_failure:
@@ -105,7 +105,7 @@ def verify_repo_commit(
         repo = git.Repo(path, search_parent_directories=True)
         if repo.head.object.hexsha != commit:
             if pass_on_failure:
-                launch.logging.get_logger("launch.user").warn(
+                launch.logging.get_logger("launch.user").warning(
                     f"Git repo at {path.absolute()} is not at commit {commit}. Currently at {repo.head.object.hexsha}."
                 )
             else:
@@ -115,7 +115,7 @@ def verify_repo_commit(
                 f"Git repo at {path.absolute()} is at commit {commit}."
             )
     except Exception as e:
-        launch.logging.get_logger("launch.user").warn(
+        launch.logging.get_logger("launch.user").warning(
             f"Error getting git repo info at {path.absolute()}: {e}"
         )
         if not pass_on_failure:
@@ -183,7 +183,7 @@ def save_git_diff(
         with open(output_file, "w") as f:
             f.write(repo.git.diff())
     except Exception as e:
-        launch.logging.get_logger("launch.user").warn(
+        launch.logging.get_logger("launch.user").warning(
             f"Error getting git repo info at {path.absolute()}: {e}"
         )
         if not pass_on_failure:
