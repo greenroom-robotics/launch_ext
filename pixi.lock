@@ -35,7 +35,7 @@ environments:
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-rosgraph-msgs-2.4.5-np2py314h53a0733_101.conda
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-rosidl-core-generators-0.4.3-np2py314h53a0733_101.conda
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-rosidl-generator-mypy-0.2.1-np2py314h53a0733_101.conda
-      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-rosidl-generator-pydantic-1.4.0-np2py314h53a0733_101.conda
+      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-rosidl-generator-pydantic-1.4.1-np2py314h53a0733_101.conda
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-sensor-msgs-5.9.4-np2py314h53a0733_101.conda
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-service-msgs-2.4.5-np2py314h53a0733_101.conda
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-shape-msgs-5.9.4-np2py314h53a0733_101.conda
@@ -514,7 +514,7 @@ environments:
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-rosgraph-msgs-2.4.5-np2py314h36e155a_101.conda
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-rosidl-core-generators-0.4.3-np2py314h36e155a_101.conda
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-rosidl-generator-mypy-0.2.1-np2py314h36e155a_101.conda
-      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-rosidl-generator-pydantic-1.4.0-np2py314h36e155a_101.conda
+      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-rosidl-generator-pydantic-1.4.1-np2py314h36e155a_101.conda
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-sensor-msgs-5.9.4-np2py314h36e155a_101.conda
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-service-msgs-2.4.5-np2py314h36e155a_101.conda
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-shape-msgs-5.9.4-np2py314h36e155a_101.conda
@@ -1323,10 +1323,10 @@ packages:
   license: Apache-2.0
   size: 47430
   timestamp: 1796952121198
-- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-rosidl-generator-pydantic-1.4.0-np2py314h53a0733_101.conda
+- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-rosidl-generator-pydantic-1.4.1-np2py314h53a0733_101.conda
   subdir: linux-64
-  sha256: 8b11d5a57e8a8553909afb0d0f926eb88550b66b24ace33857fc9a7b59bae866
-  md5: 3c024c917bdf62557017da24557c7be4
+  sha256: 4a6d43153a8e142c760b872722efa128bc07119ef55a9bf8d2b19661c244ba8a
+  md5: 36702480960a928827a5e92d5f6784bc
   depends:
   - pydantic
   - python
@@ -1337,15 +1337,16 @@ packages:
   - ros2-rosidl-cmake
   - ros2-rosidl-generator-py
   - ros2-rosidl-parser
-  - libgcc >=15
+  - ros2-rosidl-pycommon
   - __glibc >=2.28,<3.0.a0
   - libstdcxx >=15
+  - libgcc >=15
+  - python_abi 3.14.* *_cp314
   - numpy >=1.25,<3
   - ros2-distro-mutex >=0.22.0,<0.23.0a0
-  - python_abi 3.14.* *_cp314
   license: Apache-2.0
-  size: 56793
-  timestamp: 1796952121205
+  size: 56416
+  timestamp: 1797397015466
 - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-sensor-msgs-5.9.4-np2py314h53a0733_101.conda
   subdir: linux-64
   sha256: f8018ee4ea7b81e3107c145ca51863afcb9a469f38bebd54c901bdb4d3cc2bb0
@@ -1918,10 +1919,10 @@ packages:
   license: Apache-2.0
   size: 47251
   timestamp: 1796952117935
-- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-rosidl-generator-pydantic-1.4.0-np2py314h36e155a_101.conda
+- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-rosidl-generator-pydantic-1.4.1-np2py314h36e155a_101.conda
   subdir: linux-aarch64
-  sha256: a44e71bc226634a0f2e559b635ffa72db1b320000a35e58810b305da66a0c305
-  md5: c5aff54d5a41fb50894c3333e64ee468
+  sha256: 461aebc59c1d6817f5c8d2ea8be42c4ea27c6fb64c24912d7410fb712ea19493
+  md5: 020a5bd27b636cafaf4f1645d1b25cce
   depends:
   - pydantic
   - python
@@ -1932,15 +1933,16 @@ packages:
   - ros2-rosidl-cmake
   - ros2-rosidl-generator-py
   - ros2-rosidl-parser
-  - libgcc >=15
+  - ros2-rosidl-pycommon
   - __glibc >=2.28,<3.0.a0
   - libstdcxx >=15
+  - libgcc >=15
   - ros2-distro-mutex >=0.22.0,<0.23.0a0
-  - python_abi 3.14.* *_cp314
   - numpy >=1.25,<3
+  - python_abi 3.14.* *_cp314
   license: Apache-2.0
-  size: 56599
-  timestamp: 1796952117942
+  size: 56200
+  timestamp: 1797397018409
 - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-sensor-msgs-5.9.4-np2py314h36e155a_101.conda
   subdir: linux-aarch64
   sha256: 20d47ce495790d42233d68ed522c9fde221d6420278b831c7e6c3f53c2165785
