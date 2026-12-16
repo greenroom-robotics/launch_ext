@@ -497,7 +497,7 @@ environments:
       - conda: https://prefix.dev/robostack-lyrical/linux-64/ros2-xacro-2.1.1-np2py314h53a0733_30.conda
       - conda: https://prefix.dev/robostack-lyrical/linux-64/ros2-yaml-cpp-vendor-9.2.1-np2py314h53a0733_30.conda
       - conda: https://prefix.dev/robostack-lyrical/linux-64/ros2-zstd-cmake-module-0.33.4-np2py314h53a0733_30.conda
-      - conda_source: launch_ext[f54a173b] @ .
+      - conda_source: launch_ext[c95e3f98] @ .
       linux-aarch64:
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-action-msgs-2.4.5-np2py314h36e155a_101.conda
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-builtin-interfaces-2.4.5-np2py314h36e155a_101.conda
@@ -984,7 +984,7 @@ environments:
       - conda: https://prefix.dev/robostack-lyrical/linux-aarch64/ros2-xacro-2.1.1-np2py314h36e155a_30.conda
       - conda: https://prefix.dev/robostack-lyrical/linux-aarch64/ros2-yaml-cpp-vendor-9.2.1-np2py314h36e155a_30.conda
       - conda: https://prefix.dev/robostack-lyrical/linux-aarch64/ros2-zstd-cmake-module-0.33.4-np2py314h36e155a_30.conda
-      - conda_source: launch_ext[e0d2c30f] @ .
+      - conda_source: launch_ext[e103b061] @ .
 packages:
 - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-action-msgs-2.4.5-np2py314h53a0733_101.conda
   subdir: linux-64
@@ -2176,6 +2176,21 @@ packages:
   license: Apache-2.0
   size: 27121
   timestamp: 1796952118046
+- conda: az://stgrcondachannel.blob.core.windows.net/general/noarch/gr-ros-pins-0.22.0-lyrical_d2bd952_0.conda
+  subdir: noarch
+  sha256: 70ea8564c7ceb134615dda28dca3e4d6792b944b862d98f7dae9030c88550e33
+  md5: b098dedae8a6abd10d3dc49571acd35d
+  constrains:
+  - ros2-distro-mutex 0.22.* lyrical_*
+  - libboost 1.90.*
+  - libboost-devel 1.90.*
+  - libboost-headers 1.90.*
+  - libboost-python 1.90.*
+  - libboost-python-devel 1.90.*
+  - libopencv 5.0.0.*
+  license: LicenseRef-Greenroom-Proprietary
+  size: 2393
+  timestamp: 1797392085759
 - conda: az://stgrcondachannel.blob.core.windows.net/general/noarch/mold-linker-0.1.0-h4616a5c_1.conda
   subdir: noarch
   sha256: 55898fa555faf574e31e478eb1ef485171895bedf02de39b239abb51149174a8
@@ -9536,16 +9551,6 @@ packages:
     - ros2-distro-mutex >=0.22.0,<0.23.0a0
   size: 2255
   timestamp: 1792750235597
-- conda: https://prefix.dev/robostack-lyrical/linux-64/ros2-distro-mutex-0.23.0-lyrical_36.conda
-  sha256: 2b6d8c30d6994c73b96d45f811e8d89a6b79b56d9f0f25f325b56b932b0d85aa
-  md5: 482970366a8391e127db50f51869e65b
-  attestations_sha256: 5ffa1b287a5d2690f72f96f58dc9962993fe3038de90d57b02c9ffade4bb0cc6
-  license: BSD-3-Clause
-  run_exports:
-    weak:
-    - ros2-distro-mutex >=0.23.0,<0.24.0a0
-  size: 2252
-  timestamp: 1796947987196
 - conda: https://prefix.dev/robostack-lyrical/linux-64/ros2-eigen3-cmake-module-0.5.1-np2py314h53a0733_30.conda
   sha256: 0a48fd115e37b75dba68701a1b86b2967c3de0410b537bdadcf6ef2e9150bb19
   md5: 825ece1bc91cc8b3b790dd20f096f63c
@@ -10821,23 +10826,6 @@ packages:
   run_exports: {}
   size: 38376
   timestamp: 1792750252514
-- conda: https://prefix.dev/robostack-lyrical/linux-64/ros2-ros-workspace-1.0.3-np2py314h53a0733_36.conda
-  sha256: b17270e18d390c60b387753427210b130b2099abe663263684c258921bc835e2
-  md5: 417f6f460ab2319ad6fe92969e1f6f98
-  attestations_sha256: b9537547f2551c75c7bd6dec7aa48389f39526a4ff6ccdabdcf094d64cbf5b68
-  depends:
-  - python
-  - ros2-distro-mutex 0.23.* lyrical_*
-  - __glibc >=2.28,<3.0.a0
-  - libstdcxx >=15
-  - libgcc >=15
-  - python_abi 3.14.* *_cp314
-  - ros2-distro-mutex >=0.23.0,<0.24.0a0
-  - numpy >=1.25,<3
-  license: Apache-2.0
-  run_exports: {}
-  size: 40081
-  timestamp: 1796947987219
 - conda: https://prefix.dev/robostack-lyrical/linux-64/ros2-ros2action-0.40.9-np2py314h53a0733_30.conda
   sha256: b6dfe5032c341c17de9348795e74ce1e0f3ada5f4a5a99c0b305611d1e5819df
   md5: 835b2c854af7780e9f565906f1c837b0
@@ -13801,16 +13789,6 @@ packages:
     - ros2-distro-mutex >=0.22.0,<0.23.0a0
   size: 2252
   timestamp: 1792750242890
-- conda: https://prefix.dev/robostack-lyrical/linux-aarch64/ros2-distro-mutex-0.23.0-lyrical_36.conda
-  sha256: 9c10d93048480d6401c3abd2bc63d82842ad573789f7ad075d2fedc1a24cd2e6
-  md5: 33306400d64bafd632615421f85ad2a0
-  attestations_sha256: 4b19f31eacb33eea7548b17f0ba8d79a1a265efbde109d162e8b79c9a63562ce
-  license: BSD-3-Clause
-  run_exports:
-    weak:
-    - ros2-distro-mutex >=0.23.0,<0.24.0a0
-  size: 2254
-  timestamp: 1796947995596
 - conda: https://prefix.dev/robostack-lyrical/linux-aarch64/ros2-eigen3-cmake-module-0.5.1-np2py314h36e155a_30.conda
   sha256: a4010337d054e5b2671ec4d97f8fe7398495bb1cfda97067f47a5941771966cf
   md5: 575707069d727c1adfee68528b28c44d
@@ -15086,23 +15064,6 @@ packages:
   run_exports: {}
   size: 38335
   timestamp: 1792750255402
-- conda: https://prefix.dev/robostack-lyrical/linux-aarch64/ros2-ros-workspace-1.0.3-np2py314h36e155a_36.conda
-  sha256: d23b4f504135448835d6194307bea35db09cdbbf7fa6288aa7c2fa5cddc4ae6b
-  md5: 45fd61d939ce8da547ebb4420de08c33
-  attestations_sha256: 4377c684a622a4cad411ca39f21a2c5e3f921c4b5416030502808c5912da8dfe
-  depends:
-  - python
-  - ros2-distro-mutex 0.23.* lyrical_*
-  - libstdcxx >=15
-  - libgcc >=15
-  - __glibc >=2.28,<3.0.a0
-  - ros2-distro-mutex >=0.23.0,<0.24.0a0
-  - python_abi 3.14.* *_cp314
-  - numpy >=1.25,<3
-  license: Apache-2.0
-  run_exports: {}
-  size: 39890
-  timestamp: 1796947995630
 - conda: https://prefix.dev/robostack-lyrical/linux-aarch64/ros2-ros2action-0.40.9-np2py314h36e155a_30.conda
   sha256: 3929a0894c7b73f1c94fcbe7f63edbaf7de2299d9145523b7e0bc415faf4ce0c
   md5: eb421fed9d76e8e281366468b312dc48
@@ -17060,110 +17021,7 @@ packages:
   run_exports: {}
   size: 28904
   timestamp: 1792753715326
-- conda_source: launch_ext[e0d2c30f] @ .
-  variants:
-    target_platform: noarch
-  depends:
-  - dbus-python
-  - git
-  - gitpython >=3.1,<4
-  - jinja2 >=3.1,<4
-  - psutil >=5,<8
-  - pydantic >=2,<3
-  - python *
-  - ros2-distro-mutex * lyrical_*
-  - ros2-example-interfaces
-  - ros2-launch
-  - ros2-launch-ros
-  - ros2-ros-workspace
-  - ros2-xacro
-  extra_depends:
-    test:
-    - pytest
-    - ros2-ament-lint-auto
-    - ros2-dev-tools-meta
-  license: MIT
-  build_packages:
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/_openmp_mutex-4.5-20_gnu.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/bzip2-1.0.8-h4777abc_10.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/c-ares-1.34.9-h29ee22c_0.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/cmake-4.5.1-h22eea1b_1.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/git-2.56.1-pl5440he8b3b7f_1.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/git-lfs-3.8.1-hcf061c0_0.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/icu-79.1-py313h6ffeb17_0.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/keyutils-1.6.3-h5bc82ec_1.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/krb5-1.22.3-h21943a6_1.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/ld_impl_linux-aarch64-2.46.1-bootstrap_h5389653_3.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/libcurl-8.24.0-h89b859c_0.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/libedit-3.1.20260512-pl5321hc48eb74_0.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/libev-4.33-h80f16a2_3.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/libexpat-2.11.0-h4154aff_0.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/libffi-3.7.0-hdaad0be_1.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/libgcc-16.2.0-h205dda4_8.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/libgomp-16.2.0-h8acb6b2_8.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/libiconv-1.18-h1ea5142_3.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/liblzma-5.8.5-h5bc82ec_0.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/libmpdec-4.0.0-he30d5cf_2.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/libnghttp2-1.71.0-h0d23a54_1.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/libpsl-0.23.1-h37fd031_4.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/libsqlite-3.55.0-hd30aa83_0.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/libssh2-1.11.1-h82fc6c2_3.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/libstdcxx-16.2.0-hef695bb_8.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/libuuid-2.42.4-hd6fdeab_1.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/libuv-1.52.1-h80f16a2_1.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/libxcrypt-4.4.38-h80f16a2_0.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/libzlib-1.3.2-hef77f89_4.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/ncurses-6.6-h2b6f883_1.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/ninja-1.13.2-hdc560ac_1.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/openssl-3.6.5-he6ad1d5_0.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/pcre2-10.49-he574923_0.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/perl-5.44.0-1_h5bc82ec_perl5.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/python-3.15.3-h1c0d211_100_cp315.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/rhash-1.4.6-he30d5cf_2.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/tk-8.6.13-noxft_hf03c496_4.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/zstd-1.6.0-hb4c5c4e_0.conda
-  - conda: https://prefix.dev/conda-forge/noarch/ca-certificates-2026.11.20-hbd8a1cb_0.conda
-  - conda: https://prefix.dev/conda-forge/noarch/cpython-3.15.3-py315hd8ed1ab_100.conda
-  - conda: https://prefix.dev/conda-forge/noarch/python_abi-3.15-9_cp315.conda
-  - conda: https://prefix.dev/conda-forge/noarch/setuptools-84.2.1-pyhe730653_0.conda
-  - conda: https://prefix.dev/conda-forge/noarch/tzdata-2026e-h5d301ff_0.conda
-  host_packages:
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/_openmp_mutex-4.5-20_gnu.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/bzip2-1.0.8-h4777abc_10.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/ld_impl_linux-aarch64-2.46.1-bootstrap_h5389653_3.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/libblas-3.11.0-12_haddc8a3_openblas.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/libcblas-3.11.0-12_hd72aa62_openblas.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/libexpat-2.11.0-h4154aff_0.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/libffi-3.7.0-hdaad0be_1.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/libgcc-16.2.0-h205dda4_8.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/libgfortran-16.2.0-he9431aa_8.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/libgfortran5-16.2.0-hc864f27_8.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/libgomp-16.2.0-h8acb6b2_8.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/liblapack-3.11.0-12_h88aeb00_openblas.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/liblzma-5.8.5-h5bc82ec_0.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/libmpdec-4.0.0-he30d5cf_2.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/libopenblas-0.3.34-pthreads_h4148b7d_2.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/libpython-3.14.11-h150030a_100_cp314.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/libsqlite-3.55.0-hd26f1b6_100.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/libstdcxx-16.2.0-hef695bb_8.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/libuuid-2.42.4-hd6fdeab_1.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/libzlib-1.3.2-hef77f89_4.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/ncurses-6.6-h2b6f883_1.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/numpy-2.5.5-py314h6cbe925_1.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/openssl-3.6.5-he6ad1d5_0.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/pkg-config-0.29.2-hfbd14cd_1013.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/python-3.14.11-hdb0ee52_100_cp314.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/readline-8.3-hc79d7d1_2.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/tk-8.6.13-noxft_hf03c496_4.conda
-  - conda: https://prefix.dev/conda-forge/linux-aarch64/zstd-1.6.0-hb4c5c4e_0.conda
-  - conda: https://prefix.dev/conda-forge/noarch/ca-certificates-2026.11.20-hbd8a1cb_0.conda
-  - conda: https://prefix.dev/conda-forge/noarch/pip-26.3.1-pyh145f28c_0.conda
-  - conda: https://prefix.dev/conda-forge/noarch/python_abi-3.14-9_cp314.conda
-  - conda: https://prefix.dev/conda-forge/noarch/setuptools-84.2.1-pyhe730653_0.conda
-  - conda: https://prefix.dev/conda-forge/noarch/tzdata-2026e-h5d301ff_0.conda
-  - conda: https://prefix.dev/robostack-lyrical/linux-aarch64/ros2-distro-mutex-0.23.0-lyrical_36.conda
-  - conda: https://prefix.dev/robostack-lyrical/linux-aarch64/ros2-ros-workspace-1.0.3-np2py314h36e155a_36.conda
-- conda_source: launch_ext[f54a173b] @ .
+- conda_source: launch_ext[c95e3f98] @ .
   variants:
     target_platform: noarch
   depends:
@@ -17231,6 +17089,7 @@ packages:
   - conda: https://prefix.dev/conda-forge/noarch/setuptools-84.2.1-pyhe730653_0.conda
   - conda: https://prefix.dev/conda-forge/noarch/tzdata-2026e-h5d301ff_0.conda
   host_packages:
+  - conda: az://stgrcondachannel.blob.core.windows.net/general/noarch/gr-ros-pins-0.22.0-lyrical_d2bd952_0.conda
   - conda: https://prefix.dev/conda-forge/linux-64/_openmp_mutex-4.5-20_gnu.conda
   - conda: https://prefix.dev/conda-forge/linux-64/bzip2-1.0.8-hda65f42_10.conda
   - conda: https://prefix.dev/conda-forge/linux-64/ld_impl_linux-64-2.46.1-bootstrap_ha15bf96_3.conda
@@ -17264,5 +17123,109 @@ packages:
   - conda: https://prefix.dev/conda-forge/noarch/python_abi-3.14-9_cp314.conda
   - conda: https://prefix.dev/conda-forge/noarch/setuptools-84.2.1-pyhe730653_0.conda
   - conda: https://prefix.dev/conda-forge/noarch/tzdata-2026e-h5d301ff_0.conda
-  - conda: https://prefix.dev/robostack-lyrical/linux-64/ros2-distro-mutex-0.23.0-lyrical_36.conda
-  - conda: https://prefix.dev/robostack-lyrical/linux-64/ros2-ros-workspace-1.0.3-np2py314h53a0733_36.conda
+  - conda: https://prefix.dev/robostack-lyrical/linux-64/ros2-distro-mutex-0.22.0-lyrical_30.conda
+  - conda: https://prefix.dev/robostack-lyrical/linux-64/ros2-ros-workspace-1.0.3-np2py314h53a0733_30.conda
+- conda_source: launch_ext[e103b061] @ .
+  variants:
+    target_platform: noarch
+  depends:
+  - dbus-python
+  - git
+  - gitpython >=3.1,<4
+  - jinja2 >=3.1,<4
+  - psutil >=5,<8
+  - pydantic >=2,<3
+  - python *
+  - ros2-distro-mutex * lyrical_*
+  - ros2-example-interfaces
+  - ros2-launch
+  - ros2-launch-ros
+  - ros2-ros-workspace
+  - ros2-xacro
+  extra_depends:
+    test:
+    - pytest
+    - ros2-ament-lint-auto
+    - ros2-dev-tools-meta
+  license: MIT
+  build_packages:
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/_openmp_mutex-4.5-20_gnu.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/bzip2-1.0.8-h4777abc_10.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/c-ares-1.34.9-h29ee22c_0.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/cmake-4.5.1-h22eea1b_1.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/git-2.56.1-pl5440he8b3b7f_1.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/git-lfs-3.8.1-hcf061c0_0.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/icu-79.1-py313h6ffeb17_0.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/keyutils-1.6.3-h5bc82ec_1.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/krb5-1.22.3-h21943a6_1.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/ld_impl_linux-aarch64-2.46.1-bootstrap_h5389653_3.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/libcurl-8.24.0-h89b859c_0.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/libedit-3.1.20260512-pl5321hc48eb74_0.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/libev-4.33-h80f16a2_3.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/libexpat-2.11.0-h4154aff_0.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/libffi-3.7.0-hdaad0be_1.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/libgcc-16.2.0-h205dda4_8.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/libgomp-16.2.0-h8acb6b2_8.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/libiconv-1.18-h1ea5142_3.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/liblzma-5.8.5-h5bc82ec_0.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/libmpdec-4.0.0-he30d5cf_2.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/libnghttp2-1.71.0-h0d23a54_1.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/libpsl-0.23.1-h37fd031_4.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/libsqlite-3.55.0-hd30aa83_0.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/libssh2-1.11.1-h82fc6c2_3.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/libstdcxx-16.2.0-hef695bb_8.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/libuuid-2.42.4-hd6fdeab_1.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/libuv-1.52.1-h80f16a2_1.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/libxcrypt-4.4.38-h80f16a2_0.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/libzlib-1.3.2-hef77f89_4.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/ncurses-6.6-h2b6f883_1.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/ninja-1.13.2-hdc560ac_1.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/openssl-3.6.5-he6ad1d5_0.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/pcre2-10.49-he574923_0.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/perl-5.44.0-1_h5bc82ec_perl5.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/python-3.15.3-h1c0d211_100_cp315.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/rhash-1.4.6-he30d5cf_2.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/tk-8.6.13-noxft_hf03c496_4.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/zstd-1.6.0-hb4c5c4e_0.conda
+  - conda: https://prefix.dev/conda-forge/noarch/ca-certificates-2026.11.20-hbd8a1cb_0.conda
+  - conda: https://prefix.dev/conda-forge/noarch/cpython-3.15.3-py315hd8ed1ab_100.conda
+  - conda: https://prefix.dev/conda-forge/noarch/python_abi-3.15-9_cp315.conda
+  - conda: https://prefix.dev/conda-forge/noarch/setuptools-84.2.1-pyhe730653_0.conda
+  - conda: https://prefix.dev/conda-forge/noarch/tzdata-2026e-h5d301ff_0.conda
+  host_packages:
+  - conda: az://stgrcondachannel.blob.core.windows.net/general/noarch/gr-ros-pins-0.22.0-lyrical_d2bd952_0.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/_openmp_mutex-4.5-20_gnu.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/bzip2-1.0.8-h4777abc_10.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/ld_impl_linux-aarch64-2.46.1-bootstrap_h5389653_3.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/libblas-3.11.0-12_haddc8a3_openblas.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/libcblas-3.11.0-12_hd72aa62_openblas.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/libexpat-2.11.0-h4154aff_0.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/libffi-3.7.0-hdaad0be_1.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/libgcc-16.2.0-h205dda4_8.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/libgfortran-16.2.0-he9431aa_8.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/libgfortran5-16.2.0-hc864f27_8.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/libgomp-16.2.0-h8acb6b2_8.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/liblapack-3.11.0-12_h88aeb00_openblas.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/liblzma-5.8.5-h5bc82ec_0.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/libmpdec-4.0.0-he30d5cf_2.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/libopenblas-0.3.34-pthreads_h4148b7d_2.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/libpython-3.14.11-h150030a_100_cp314.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/libsqlite-3.55.0-hd26f1b6_100.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/libstdcxx-16.2.0-hef695bb_8.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/libuuid-2.42.4-hd6fdeab_1.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/libzlib-1.3.2-hef77f89_4.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/ncurses-6.6-h2b6f883_1.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/numpy-2.5.5-py314h6cbe925_1.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/openssl-3.6.5-he6ad1d5_0.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/pkg-config-0.29.2-hfbd14cd_1013.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/python-3.14.11-hdb0ee52_100_cp314.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/readline-8.3-hc79d7d1_2.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/tk-8.6.13-noxft_hf03c496_4.conda
+  - conda: https://prefix.dev/conda-forge/linux-aarch64/zstd-1.6.0-hb4c5c4e_0.conda
+  - conda: https://prefix.dev/conda-forge/noarch/ca-certificates-2026.11.20-hbd8a1cb_0.conda
+  - conda: https://prefix.dev/conda-forge/noarch/pip-26.3.1-pyh145f28c_0.conda
+  - conda: https://prefix.dev/conda-forge/noarch/python_abi-3.14-9_cp314.conda
+  - conda: https://prefix.dev/conda-forge/noarch/setuptools-84.2.1-pyhe730653_0.conda
+  - conda: https://prefix.dev/conda-forge/noarch/tzdata-2026e-h5d301ff_0.conda
+  - conda: https://prefix.dev/robostack-lyrical/linux-aarch64/ros2-distro-mutex-0.22.0-lyrical_30.conda
+  - conda: https://prefix.dev/robostack-lyrical/linux-aarch64/ros2-ros-workspace-1.0.3-np2py314h36e155a_30.conda
