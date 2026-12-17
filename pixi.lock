@@ -20,36 +20,36 @@ environments:
     - url: https://prefix.dev/conda-forge/
     packages:
       linux-64:
-      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-action-msgs-2.4.5-np2py314h53a0733_101.conda
-      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-builtin-interfaces-2.4.5-np2py314h53a0733_101.conda
-      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-composition-interfaces-2.4.5-np2py314h53a0733_101.conda
+      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-action-msgs-2.4.5-np2py314hf11b1ed_102.conda
+      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-builtin-interfaces-2.4.5-np2py314hf11b1ed_102.conda
+      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-composition-interfaces-2.4.5-np2py314hf11b1ed_102.conda
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-diagnostic-msgs-5.9.4-np2py314h53a0733_101.conda
-      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-example-interfaces-0.14.1-np2py314h53a0733_101.conda
+      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-example-interfaces-0.14.1-np2py314hf11b1ed_102.conda
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-geometry-msgs-5.9.4-np2py314h53a0733_101.conda
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-launch-testing-3.9.9-np2py314h53a0733_101.conda
-      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-lifecycle-msgs-2.4.5-np2py314h53a0733_101.conda
+      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-lifecycle-msgs-2.4.5-np2py314hf11b1ed_102.conda
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-nav-msgs-5.9.4-np2py314h53a0733_101.conda
-      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-rcl-interfaces-2.4.5-np2py314h53a0733_101.conda
+      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-rcl-interfaces-2.4.5-np2py314hf11b1ed_102.conda
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-rclcpp-32.0.4-np2py314h53a0733_101.conda
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-rmw-zenoh-cpp-0.10.8-np2py314h1179416_101.conda
-      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-rosgraph-msgs-2.4.5-np2py314h53a0733_101.conda
-      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-rosidl-core-generators-0.4.3-np2py314h53a0733_101.conda
-      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-rosidl-generator-mypy-0.2.1-np2py314h53a0733_101.conda
-      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-rosidl-generator-pydantic-1.4.1-np2py314h53a0733_101.conda
+      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-rosgraph-msgs-2.4.5-np2py314hf11b1ed_102.conda
+      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-rosidl-core-generators-0.4.3-np2py314hf11b1ed_102.conda
+      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-rosidl-generator-mypy-0.2.1-np2py314hf11b1ed_102.conda
+      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-rosidl-generator-pydantic-1.4.1-np2py314hf11b1ed_102.conda
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-sensor-msgs-5.9.4-np2py314h53a0733_101.conda
-      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-service-msgs-2.4.5-np2py314h53a0733_101.conda
+      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-service-msgs-2.4.5-np2py314hf11b1ed_102.conda
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-shape-msgs-5.9.4-np2py314h53a0733_101.conda
-      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-statistics-msgs-2.4.5-np2py314h53a0733_101.conda
+      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-statistics-msgs-2.4.5-np2py314hf11b1ed_102.conda
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-std-msgs-5.9.4-np2py314h53a0733_101.conda
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-std-srvs-5.9.4-np2py314h53a0733_101.conda
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-stereo-msgs-5.9.4-np2py314h53a0733_101.conda
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-trajectory-msgs-5.9.4-np2py314h53a0733_101.conda
-      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-type-description-interfaces-2.4.5-np2py314h53a0733_101.conda
-      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-unique-identifier-msgs-2.8.1-np2py314h53a0733_101.conda
+      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-type-description-interfaces-2.4.5-np2py314hf11b1ed_102.conda
+      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-unique-identifier-msgs-2.8.1-np2py314hf11b1ed_102.conda
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-visualization-msgs-5.9.4-np2py314h53a0733_101.conda
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-zenoh-cpp-vendor-0.10.8-np2py314h1179416_101.conda
       - conda: az://stgrcondachannel.blob.core.windows.net/general/noarch/mold-linker-0.1.0-h4616a5c_1.conda
-      - conda: az://stgrcondachannel.blob.core.windows.net/general/noarch/ros2-dev-tools-meta-0.2.6-h206fecc_4.conda
+      - conda: az://stgrcondachannel.blob.core.windows.net/general/noarch/ros2-dev-tools-meta-0.2.6-ha4c911f_5.conda
       - conda: https://prefix.dev/conda-forge/linux-64/_openmp_mutex-4.5-20_gnu.conda
       - conda: https://prefix.dev/conda-forge/linux-64/ast-serialize-0.13.1-py311hf77984d_0.conda
       - conda: https://prefix.dev/conda-forge/linux-64/at-spi2-atk-2.38.0-h0630a04_3.tar.bz2
@@ -80,8 +80,8 @@ environments:
       - conda: https://prefix.dev/conda-forge/linux-64/foonathan-memory-0.7.4-h54a6638_1.conda
       - conda: https://prefix.dev/conda-forge/linux-64/freetype-2.15.0-ha770c72_0.conda
       - conda: https://prefix.dev/conda-forge/linux-64/fribidi-1.0.18-h7cc23a3_0.conda
-      - conda: https://prefix.dev/conda-forge/linux-64/gcc_impl_linux-64-15.2.0-h8ddf172_20.conda
-      - conda: https://prefix.dev/conda-forge/linux-64/gcc_linux-64-15.2.0-h7be306e_28.conda
+      - conda: https://prefix.dev/conda-forge/linux-64/gcc_impl_linux-64-16.2.0-hf10c6be_8.conda
+      - conda: https://prefix.dev/conda-forge/linux-64/gcc_linux-64-16.2.0-h0ab548f_4.conda
       - conda: https://prefix.dev/conda-forge/linux-64/gdk-pixbuf-2.44.8-he37c42e_4.conda
       - conda: https://prefix.dev/conda-forge/linux-64/git-2.56.1-pl5440hd619e0c_1.conda
       - conda: https://prefix.dev/conda-forge/linux-64/glib-tools-2.90.2-hd6da7f6_0.conda
@@ -91,8 +91,8 @@ environments:
       - conda: https://prefix.dev/conda-forge/linux-64/gtest-1.18.0-h171cf75_1.conda
       - conda: https://prefix.dev/conda-forge/linux-64/gtk3-3.24.52-hf1e1c66_3.conda
       - conda: https://prefix.dev/conda-forge/linux-64/gts-0.7.6-hc66887a_5.conda
-      - conda: https://prefix.dev/conda-forge/linux-64/gxx_impl_linux-64-15.2.0-he8f701c_20.conda
-      - conda: https://prefix.dev/conda-forge/linux-64/gxx_linux-64-15.2.0-h71fc77c_28.conda
+      - conda: https://prefix.dev/conda-forge/linux-64/gxx_impl_linux-64-16.2.0-h0d273dc_8.conda
+      - conda: https://prefix.dev/conda-forge/linux-64/gxx_linux-64-16.2.0-h223162a_4.conda
       - conda: https://prefix.dev/conda-forge/linux-64/hicolor-icon-theme-0.17-hfc2019e_4.conda
       - conda: https://prefix.dev/conda-forge/linux-64/icu-79.1-py314hb486520_0.conda
       - conda: https://prefix.dev/conda-forge/linux-64/keyutils-1.6.3-h7cc23a3_1.conda
@@ -147,7 +147,7 @@ environments:
       - conda: https://prefix.dev/conda-forge/linux-64/libpsl-0.23.1-h7fe8442_4.conda
       - conda: https://prefix.dev/conda-forge/linux-64/libpython-3.14.11-hd51c5da_100_cp314.conda
       - conda: https://prefix.dev/conda-forge/linux-64/librsvg-2.62.4-ha427ee3_0.conda
-      - conda: https://prefix.dev/conda-forge/linux-64/libsanitizer-15.2.0-h984fb3e_20.conda
+      - conda: https://prefix.dev/conda-forge/linux-64/libsanitizer-16.2.0-h3048135_8.conda
       - conda: https://prefix.dev/conda-forge/linux-64/libsqlite-3.55.0-hf739112_0.conda
       - conda: https://prefix.dev/conda-forge/linux-64/libssh2-1.11.1-h1814cea_3.conda
       - conda: https://prefix.dev/conda-forge/linux-64/libstdcxx-16.2.0-h934c35e_8.conda
@@ -273,8 +273,8 @@ environments:
       - conda: https://prefix.dev/conda-forge/noarch/jinja2-3.1.6-pyhcf101f3_1.conda
       - conda: https://prefix.dev/conda-forge/noarch/kernel-headers_linux-64-4.18.0-he073ed8_9.conda
       - conda: https://prefix.dev/conda-forge/noarch/lark-parser-0.12.0-pyhd8ed1ab_1.conda
-      - conda: https://prefix.dev/conda-forge/noarch/libgcc-devel_linux-64-15.2.0-hcc6f6b0_120.conda
-      - conda: https://prefix.dev/conda-forge/noarch/libstdcxx-devel_linux-64-15.2.0-hd446a21_120.conda
+      - conda: https://prefix.dev/conda-forge/noarch/libgcc-devel_linux-64-16.2.0-he3ce08f_108.conda
+      - conda: https://prefix.dev/conda-forge/noarch/libstdcxx-devel_linux-64-16.2.0-h86e191b_108.conda
       - conda: https://prefix.dev/conda-forge/noarch/mccabe-0.7.0-pyhd8ed1ab_1.conda
       - conda: https://prefix.dev/conda-forge/noarch/mypy_extensions-1.2.0-pyh5ded981_1.conda
       - conda: https://prefix.dev/conda-forge/noarch/osrf_pycommon-0.2.1-pyhd8ed1ab_0.tar.bz2
@@ -499,36 +499,36 @@ environments:
       - conda: https://prefix.dev/robostack-lyrical/linux-64/ros2-zstd-cmake-module-0.33.4-np2py314h53a0733_30.conda
       - conda_source: launch_ext[c95e3f98] @ .
       linux-aarch64:
-      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-action-msgs-2.4.5-np2py314h36e155a_101.conda
-      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-builtin-interfaces-2.4.5-np2py314h36e155a_101.conda
-      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-composition-interfaces-2.4.5-np2py314h36e155a_101.conda
+      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-action-msgs-2.4.5-np2py314hd5366fc_102.conda
+      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-builtin-interfaces-2.4.5-np2py314hd5366fc_102.conda
+      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-composition-interfaces-2.4.5-np2py314hd5366fc_102.conda
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-diagnostic-msgs-5.9.4-np2py314h36e155a_101.conda
-      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-example-interfaces-0.14.1-np2py314h36e155a_101.conda
+      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-example-interfaces-0.14.1-np2py314hd5366fc_102.conda
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-geometry-msgs-5.9.4-np2py314h36e155a_101.conda
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-launch-testing-3.9.9-np2py314h36e155a_101.conda
-      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-lifecycle-msgs-2.4.5-np2py314h36e155a_101.conda
+      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-lifecycle-msgs-2.4.5-np2py314hd5366fc_102.conda
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-nav-msgs-5.9.4-np2py314h36e155a_101.conda
-      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-rcl-interfaces-2.4.5-np2py314h36e155a_101.conda
+      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-rcl-interfaces-2.4.5-np2py314hd5366fc_102.conda
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-rclcpp-32.0.4-np2py314h36e155a_101.conda
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-rmw-zenoh-cpp-0.10.8-np2py314h0fbd2fa_101.conda
-      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-rosgraph-msgs-2.4.5-np2py314h36e155a_101.conda
-      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-rosidl-core-generators-0.4.3-np2py314h36e155a_101.conda
-      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-rosidl-generator-mypy-0.2.1-np2py314h36e155a_101.conda
-      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-rosidl-generator-pydantic-1.4.1-np2py314h36e155a_101.conda
+      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-rosgraph-msgs-2.4.5-np2py314hd5366fc_102.conda
+      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-rosidl-core-generators-0.4.3-np2py314hd5366fc_102.conda
+      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-rosidl-generator-mypy-0.2.1-np2py314hd5366fc_102.conda
+      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-rosidl-generator-pydantic-1.4.1-np2py314hd5366fc_102.conda
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-sensor-msgs-5.9.4-np2py314h36e155a_101.conda
-      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-service-msgs-2.4.5-np2py314h36e155a_101.conda
+      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-service-msgs-2.4.5-np2py314hd5366fc_102.conda
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-shape-msgs-5.9.4-np2py314h36e155a_101.conda
-      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-statistics-msgs-2.4.5-np2py314h36e155a_101.conda
+      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-statistics-msgs-2.4.5-np2py314hd5366fc_102.conda
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-std-msgs-5.9.4-np2py314h36e155a_101.conda
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-std-srvs-5.9.4-np2py314h36e155a_101.conda
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-stereo-msgs-5.9.4-np2py314h36e155a_101.conda
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-trajectory-msgs-5.9.4-np2py314h36e155a_101.conda
-      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-type-description-interfaces-2.4.5-np2py314h36e155a_101.conda
-      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-unique-identifier-msgs-2.8.1-np2py314h36e155a_101.conda
+      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-type-description-interfaces-2.4.5-np2py314hd5366fc_102.conda
+      - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-unique-identifier-msgs-2.8.1-np2py314hd5366fc_102.conda
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-visualization-msgs-5.9.4-np2py314h36e155a_101.conda
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-zenoh-cpp-vendor-0.10.8-np2py314h0fbd2fa_101.conda
       - conda: az://stgrcondachannel.blob.core.windows.net/general/noarch/mold-linker-0.1.0-h4616a5c_1.conda
-      - conda: az://stgrcondachannel.blob.core.windows.net/general/noarch/ros2-dev-tools-meta-0.2.6-h206fecc_4.conda
+      - conda: az://stgrcondachannel.blob.core.windows.net/general/noarch/ros2-dev-tools-meta-0.2.6-ha4c911f_5.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/_openmp_mutex-4.5-20_gnu.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/ast-serialize-0.13.1-py311h8ca180e_0.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/at-spi2-atk-2.38.0-h1f2db35_3.tar.bz2
@@ -560,9 +560,9 @@ environments:
       - conda: https://prefix.dev/conda-forge/linux-aarch64/foonathan-memory-0.7.4-h7ac5ae9_1.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/freetype-2.15.0-h8af1aa0_0.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/fribidi-1.0.18-h5bc82ec_0.conda
-      - conda: https://prefix.dev/conda-forge/linux-aarch64/gcc_impl_linux-64-15.2.0-hfceb03e_20.conda
-      - conda: https://prefix.dev/conda-forge/linux-aarch64/gcc_impl_linux-aarch64-15.2.0-h1b30f02_20.conda
-      - conda: https://prefix.dev/conda-forge/linux-aarch64/gcc_linux-64-15.2.0-hcaa0a3e_28.conda
+      - conda: https://prefix.dev/conda-forge/linux-aarch64/gcc_impl_linux-64-16.2.0-hb1a61d1_8.conda
+      - conda: https://prefix.dev/conda-forge/linux-aarch64/gcc_impl_linux-aarch64-16.2.0-h309c576_8.conda
+      - conda: https://prefix.dev/conda-forge/linux-aarch64/gcc_linux-64-16.2.0-h8097bd3_4.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/gdk-pixbuf-2.44.8-h1aafd37_4.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/git-2.56.1-pl5440he8b3b7f_1.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/glib-tools-2.90.2-h44d448a_0.conda
@@ -572,9 +572,9 @@ environments:
       - conda: https://prefix.dev/conda-forge/linux-aarch64/gtest-1.18.0-hdc560ac_1.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/gtk3-3.24.52-hb1fa417_3.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/gts-0.7.6-h87729fa_5.conda
-      - conda: https://prefix.dev/conda-forge/linux-aarch64/gxx_impl_linux-64-15.2.0-h7f7de3f_20.conda
-      - conda: https://prefix.dev/conda-forge/linux-aarch64/gxx_impl_linux-aarch64-15.2.0-h4ddc44f_20.conda
-      - conda: https://prefix.dev/conda-forge/linux-aarch64/gxx_linux-64-15.2.0-h1f3741e_28.conda
+      - conda: https://prefix.dev/conda-forge/linux-aarch64/gxx_impl_linux-64-16.2.0-he2f0eaf_8.conda
+      - conda: https://prefix.dev/conda-forge/linux-aarch64/gxx_impl_linux-aarch64-16.2.0-h1e3c31f_8.conda
+      - conda: https://prefix.dev/conda-forge/linux-aarch64/gxx_linux-64-16.2.0-h78b355a_4.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/hicolor-icon-theme-0.17-h22914b5_4.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/icu-79.1-py313h6ffeb17_0.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/keyutils-1.6.3-h5bc82ec_1.conda
@@ -630,7 +630,7 @@ environments:
       - conda: https://prefix.dev/conda-forge/linux-aarch64/libpsl-0.23.1-h37fd031_4.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/libpython-3.14.11-h150030a_100_cp314.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/librsvg-2.62.4-ha90e91f_0.conda
-      - conda: https://prefix.dev/conda-forge/linux-aarch64/libsanitizer-15.2.0-h100e905_20.conda
+      - conda: https://prefix.dev/conda-forge/linux-aarch64/libsanitizer-16.2.0-h73cac2c_8.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/libsqlite-3.55.0-hd30aa83_0.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/libssh2-1.11.1-h82fc6c2_3.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/libstdcxx-16.2.0-hef695bb_8.conda
@@ -757,10 +757,10 @@ environments:
       - conda: https://prefix.dev/conda-forge/noarch/kernel-headers_linux-64-4.18.0-he073ed8_9.conda
       - conda: https://prefix.dev/conda-forge/noarch/kernel-headers_linux-aarch64-4.18.0-h05a177a_9.conda
       - conda: https://prefix.dev/conda-forge/noarch/lark-parser-0.12.0-pyhd8ed1ab_1.conda
-      - conda: https://prefix.dev/conda-forge/noarch/libgcc-devel_linux-64-15.2.0-hec7bb82_20.conda
-      - conda: https://prefix.dev/conda-forge/noarch/libgcc-devel_linux-aarch64-15.2.0-h55c397f_120.conda
-      - conda: https://prefix.dev/conda-forge/noarch/libstdcxx-devel_linux-64-15.2.0-h8244040_20.conda
-      - conda: https://prefix.dev/conda-forge/noarch/libstdcxx-devel_linux-aarch64-15.2.0-ha7b1723_120.conda
+      - conda: https://prefix.dev/conda-forge/noarch/libgcc-devel_linux-64-16.2.0-h8e1b7a3_8.conda
+      - conda: https://prefix.dev/conda-forge/noarch/libgcc-devel_linux-aarch64-16.2.0-hc0c2482_108.conda
+      - conda: https://prefix.dev/conda-forge/noarch/libstdcxx-devel_linux-64-16.2.0-hce0dde5_8.conda
+      - conda: https://prefix.dev/conda-forge/noarch/libstdcxx-devel_linux-aarch64-16.2.0-h082e5f6_108.conda
       - conda: https://prefix.dev/conda-forge/noarch/mccabe-0.7.0-pyhd8ed1ab_1.conda
       - conda: https://prefix.dev/conda-forge/noarch/mypy_extensions-1.2.0-pyh5ded981_1.conda
       - conda: https://prefix.dev/conda-forge/noarch/osrf_pycommon-0.2.1-pyhd8ed1ab_0.tar.bz2
@@ -986,10 +986,10 @@ environments:
       - conda: https://prefix.dev/robostack-lyrical/linux-aarch64/ros2-zstd-cmake-module-0.33.4-np2py314h36e155a_30.conda
       - conda_source: launch_ext[e103b061] @ .
 packages:
-- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-action-msgs-2.4.5-np2py314h53a0733_101.conda
+- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-action-msgs-2.4.5-np2py314hf11b1ed_102.conda
   subdir: linux-64
-  sha256: 4f85614b04acc40478ed254e1c5d39bf2099c5a419ba9d1676f4fb27a9bdffd3
-  md5: bbe9ab262d10e70f72ef1e65a63e70a6
+  sha256: e9f592b7104c8e980889b72584dfa86f6db1632929dc5055d3446b6c3eed693f
+  md5: c1360e7548c160850e2b9dc6ed8e3ddb
   depends:
   - python
   - ros2-builtin-interfaces
@@ -998,37 +998,37 @@ packages:
   - ros2-rosidl-core-runtime
   - ros2-service-msgs
   - ros2-unique-identifier-msgs
-  - libgcc >=15
-  - libstdcxx >=15
+  - libgcc >=16
   - __glibc >=2.28,<3.0.a0
-  - numpy >=1.25,<3
-  - python_abi 3.14.* *_cp314
+  - libstdcxx >=16
   - ros2-distro-mutex >=0.22.0,<0.23.0a0
+  - python_abi 3.14.* *_cp314
+  - numpy >=1.25,<3
   license: Apache-2.0
-  size: 177595
-  timestamp: 1796952120997
-- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-builtin-interfaces-2.4.5-np2py314h53a0733_101.conda
+  size: 179796
+  timestamp: 1797397943541
+- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-builtin-interfaces-2.4.5-np2py314hf11b1ed_102.conda
   subdir: linux-64
-  sha256: e5fc40af4da91861acdf680e56f95e70510d2c2880c1f34b6000afa5f13fe68b
-  md5: 111bc7019d7cf0be220de1d13d25c3c5
+  sha256: 5d641d236ddcb4d0ebb5ee84df20ef40c5930dcfcb2d239bd2db5f6d8ef109eb
+  md5: d7f7f318c6dad13340ad63c683998328
   depends:
   - python
   - ros2-distro-mutex 0.22.* lyrical_*
   - ros2-ros-workspace
   - ros2-rosidl-core-runtime
-  - libgcc >=15
   - __glibc >=2.28,<3.0.a0
-  - libstdcxx >=15
-  - python_abi 3.14.* *_cp314
-  - numpy >=1.25,<3
+  - libgcc >=16
+  - libstdcxx >=16
   - ros2-distro-mutex >=0.22.0,<0.23.0a0
+  - numpy >=1.25,<3
+  - python_abi 3.14.* *_cp314
   license: Apache-2.0
-  size: 91814
-  timestamp: 1796952121005
-- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-composition-interfaces-2.4.5-np2py314h53a0733_101.conda
+  size: 91965
+  timestamp: 1797397943547
+- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-composition-interfaces-2.4.5-np2py314hf11b1ed_102.conda
   subdir: linux-64
-  sha256: bcd06e6e1f121c5732852420b303bb07a34d426f882d74cc7d44389f2b4818a8
-  md5: 2c753e0c53c6307a33c1fe0b96a6d27f
+  sha256: 471c1fd3de50b13b11cd412bb69824015a4d2d90f70e5ab4b40fd685a1c04f0c
+  md5: 0f5ca870486d852b3a5e229a45601e7c
   depends:
   - python
   - ros2-distro-mutex 0.22.* lyrical_*
@@ -1036,14 +1036,14 @@ packages:
   - ros2-ros-workspace
   - ros2-rosidl-default-runtime
   - __glibc >=2.28,<3.0.a0
-  - libgcc >=15
-  - libstdcxx >=15
+  - libstdcxx >=16
+  - libgcc >=16
+  - numpy >=1.25,<3
   - ros2-distro-mutex >=0.22.0,<0.23.0a0
   - python_abi 3.14.* *_cp314
-  - numpy >=1.25,<3
   license: Apache-2.0
-  size: 269929
-  timestamp: 1796952121012
+  size: 279841
+  timestamp: 1797397943554
 - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-diagnostic-msgs-5.9.4-np2py314h53a0733_101.conda
   subdir: linux-64
   sha256: e46b84b3e91e64df45050cb53005a8e223e370015b75cd659697798941dbdfab
@@ -1065,24 +1065,24 @@ packages:
   license: Apache-2.0
   size: 258080
   timestamp: 1796952121025
-- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-example-interfaces-0.14.1-np2py314h53a0733_101.conda
+- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-example-interfaces-0.14.1-np2py314hf11b1ed_102.conda
   subdir: linux-64
-  sha256: fbb2a2ecd7557ff2709a489fab93cf1a559de4e9dcefddea67a969d422c45a01
-  md5: 0a808933af99ac9158c6f831e961e028
+  sha256: e759a5bcd0ddd49a4991b0dfde7a7aeb17d88e6c34d299007a21d9f065609f8c
+  md5: dee0ba26063be7049e674999f3a7bb12
   depends:
   - python
   - ros2-distro-mutex 0.22.* lyrical_*
   - ros2-ros-workspace
   - ros2-rosidl-default-runtime
-  - libgcc >=15
-  - libstdcxx >=15
+  - libgcc >=16
+  - libstdcxx >=16
   - __glibc >=2.28,<3.0.a0
-  - ros2-distro-mutex >=0.22.0,<0.23.0a0
   - python_abi 3.14.* *_cp314
   - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.22.0,<0.23.0a0
   license: Apache-2.0
-  size: 635199
-  timestamp: 1796952121032
+  size: 655262
+  timestamp: 1797397943574
 - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-geometry-msgs-5.9.4-np2py314h53a0733_101.conda
   subdir: linux-64
   sha256: 51a31b90c90c725e41d4372fa53315b5b5b6a71e92b41ea2b58696d3c946f1e3
@@ -1125,25 +1125,25 @@ packages:
   license: Apache-2.0
   size: 120573
   timestamp: 1796952121096
-- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-lifecycle-msgs-2.4.5-np2py314h53a0733_101.conda
+- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-lifecycle-msgs-2.4.5-np2py314hf11b1ed_102.conda
   subdir: linux-64
-  sha256: 378a2ec1864e6f086cab12a896b984307b05dd3e89da0570eeb5f09bfd55b3e4
-  md5: 956911c102b2161cfac63b8fb0c7f823
+  sha256: 853bd3ab6811c1cdd94d6151bf53361acd99a9fa5cf787ab364b8c906e4f9c74
+  md5: 6b22f677cbf44b2b6e5aaf96af786134
   depends:
   - python
   - ros2-builtin-interfaces
   - ros2-distro-mutex 0.22.* lyrical_*
   - ros2-ros-workspace
   - ros2-rosidl-default-runtime
+  - libgcc >=16
   - __glibc >=2.28,<3.0.a0
-  - libgcc >=15
-  - libstdcxx >=15
+  - libstdcxx >=16
+  - python_abi 3.14.* *_cp314
   - numpy >=1.25,<3
   - ros2-distro-mutex >=0.22.0,<0.23.0a0
-  - python_abi 3.14.* *_cp314
   license: Apache-2.0
-  size: 317894
-  timestamp: 1796952121103
+  size: 322024
+  timestamp: 1797397943642
 - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-nav-msgs-5.9.4-np2py314h53a0733_101.conda
   subdir: linux-64
   sha256: db3bec7affc5d8119fdc311510a7eee169e5843fc11743d13835067ccebe0faf
@@ -1165,25 +1165,25 @@ packages:
   license: Apache-2.0
   size: 401434
   timestamp: 1796952121119
-- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-rcl-interfaces-2.4.5-np2py314h53a0733_101.conda
+- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-rcl-interfaces-2.4.5-np2py314hf11b1ed_102.conda
   subdir: linux-64
-  sha256: 4d9f941de5c65887ed562c0604485e82d61e2ad79f0b2460ecc9c5ca0d061f09
-  md5: 63ea207005e86621d008b7fa452faee2
+  sha256: 8e023ce0a571c2e137abdbf539d0739250cacf8f2579b75afb5c4f8bcca569b6
+  md5: a62af7bb3a1e3d6aa55ebf6d5d6cc86a
   depends:
   - python
   - ros2-builtin-interfaces
   - ros2-distro-mutex 0.22.* lyrical_*
   - ros2-ros-workspace
   - ros2-rosidl-default-runtime
-  - libgcc >=15
-  - libstdcxx >=15
+  - libstdcxx >=16
+  - libgcc >=16
   - __glibc >=2.28,<3.0.a0
-  - python_abi 3.14.* *_cp314
   - ros2-distro-mutex >=0.22.0,<0.23.0a0
   - numpy >=1.25,<3
+  - python_abi 3.14.* *_cp314
   license: Apache-2.0
-  size: 716165
-  timestamp: 1796952121142
+  size: 729136
+  timestamp: 1797397943676
 - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-rclcpp-32.0.4-np2py314h53a0733_101.conda
   subdir: linux-64
   sha256: 984d5fd6b68bac2a3592fd6bac8f5d0e9ee82a7e5719c2a68ac1c607590a0ff6
@@ -1248,10 +1248,10 @@ packages:
   license: Apache-2.0 OR BSD-3-Clause
   size: 419306
   timestamp: 1796952121167
-- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-rosgraph-msgs-2.4.5-np2py314h53a0733_101.conda
+- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-rosgraph-msgs-2.4.5-np2py314hf11b1ed_102.conda
   subdir: linux-64
-  sha256: ca4b20071155acc035630d39bc71082b9dceb0afef6505024599b0ebb09802f9
-  md5: f8a2be9328683c269fe58572bc9e6f64
+  sha256: 8e13681eaf779d56f173df05fe93339b2c1b329a246889abb9487e9718e65a99
+  md5: 50ca1719d710220ef28487c4b0a41473
   depends:
   - python
   - ros2-builtin-interfaces
@@ -1259,19 +1259,19 @@ packages:
   - ros2-rcl-interfaces
   - ros2-ros-workspace
   - ros2-rosidl-default-runtime
+  - libstdcxx >=16
+  - libgcc >=16
   - __glibc >=2.28,<3.0.a0
-  - libgcc >=15
-  - libstdcxx >=15
+  - numpy >=1.25,<3
   - ros2-distro-mutex >=0.22.0,<0.23.0a0
   - python_abi 3.14.* *_cp314
-  - numpy >=1.25,<3
   license: Apache-2.0
-  size: 299018
-  timestamp: 1796952121182
-- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-rosidl-core-generators-0.4.3-np2py314h53a0733_101.conda
+  size: 302024
+  timestamp: 1797397943713
+- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-rosidl-core-generators-0.4.3-np2py314hf11b1ed_102.conda
   subdir: linux-64
-  sha256: ab8322608a5282250dd0b9a71d9283739373bdf2b2406c466e337fee330ddcb4
-  md5: 69b214db702b7a204022921159b4e39d
+  sha256: 1558755a17315e1a64a6ddeb3fe4ae7fd2dbdea2b9f58112504d6d9f13c5b52f
+  md5: f4b792e69c2f14bd937e47c420b84fe9
   depends:
   - python
   - ros2-ament-cmake-core
@@ -1291,19 +1291,19 @@ packages:
   - ros2-rosidl-typesupport-fastrtps-cpp
   - ros2-rosidl-typesupport-introspection-c
   - ros2-rosidl-typesupport-introspection-cpp
-  - libgcc >=15
-  - libstdcxx >=15
+  - libstdcxx >=16
+  - libgcc >=16
   - __glibc >=2.28,<3.0.a0
+  - ros2-distro-mutex >=0.22.0,<0.23.0a0
   - python_abi 3.14.* *_cp314
   - numpy >=1.25,<3
-  - ros2-distro-mutex >=0.22.0,<0.23.0a0
   license: Apache-2.0
-  size: 35800
-  timestamp: 1796952121190
-- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-rosidl-generator-mypy-0.2.1-np2py314h53a0733_101.conda
+  size: 35453
+  timestamp: 1797397943719
+- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-rosidl-generator-mypy-0.2.1-np2py314hf11b1ed_102.conda
   subdir: linux-64
-  sha256: dc289b7f409f5a05a90bb56f5ba52b0521101d5c627c5766307a9339713807a7
-  md5: c8c2b962d571758c30a16ad7d0e76db3
+  sha256: 974c737ac246b8d7ff21ae1c38d1e7ad44d88b13168de02d12824ebd735416c2
+  md5: 53a23a632cdaa1d8bd2c729595bd970f
   depends:
   - python
   - ros2-ament-cmake
@@ -1314,19 +1314,19 @@ packages:
   - ros2-rosidl-generator-py
   - ros2-rosidl-parser
   - ros2-rosidl-pycommon
-  - libstdcxx >=15
-  - libgcc >=15
   - __glibc >=2.28,<3.0.a0
+  - libstdcxx >=16
+  - libgcc >=16
+  - python_abi 3.14.* *_cp314
   - numpy >=1.25,<3
   - ros2-distro-mutex >=0.22.0,<0.23.0a0
-  - python_abi 3.14.* *_cp314
   license: Apache-2.0
-  size: 47430
-  timestamp: 1796952121198
-- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-rosidl-generator-pydantic-1.4.1-np2py314h53a0733_101.conda
+  size: 47143
+  timestamp: 1797397943726
+- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-rosidl-generator-pydantic-1.4.1-np2py314hf11b1ed_102.conda
   subdir: linux-64
-  sha256: 4a6d43153a8e142c760b872722efa128bc07119ef55a9bf8d2b19661c244ba8a
-  md5: 36702480960a928827a5e92d5f6784bc
+  sha256: fec5a105361b899495c482adbf13da04a6a099a265bdd0d802feff79afe43bc1
+  md5: 5b15574fecddd77dcfc49625adfd4f10
   depends:
   - pydantic
   - python
@@ -1338,15 +1338,15 @@ packages:
   - ros2-rosidl-generator-py
   - ros2-rosidl-parser
   - ros2-rosidl-pycommon
+  - libgcc >=16
+  - libstdcxx >=16
   - __glibc >=2.28,<3.0.a0
-  - libstdcxx >=15
-  - libgcc >=15
   - python_abi 3.14.* *_cp314
-  - numpy >=1.25,<3
   - ros2-distro-mutex >=0.22.0,<0.23.0a0
+  - numpy >=1.25,<3
   license: Apache-2.0
-  size: 56416
-  timestamp: 1797397015466
+  size: 56417
+  timestamp: 1797397943733
 - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-sensor-msgs-5.9.4-np2py314h53a0733_101.conda
   subdir: linux-64
   sha256: f8018ee4ea7b81e3107c145ca51863afcb9a469f38bebd54c901bdb4d3cc2bb0
@@ -1368,25 +1368,25 @@ packages:
   license: Apache-2.0
   size: 719541
   timestamp: 1796952121220
-- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-service-msgs-2.4.5-np2py314h53a0733_101.conda
+- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-service-msgs-2.4.5-np2py314hf11b1ed_102.conda
   subdir: linux-64
-  sha256: 433be8185f0805bd4e15452f59e16983143b118aa5c593d6519300a6e52ffee7
-  md5: 90a7da2ca4793d34520d26962b0613e3
+  sha256: df0ab540686f50de0c0f59a1ab7af269148f113cca87adc3b8f783d94908e818
+  md5: 2496b5c20fa559a090fe60ab72aeef52
   depends:
   - python
   - ros2-builtin-interfaces
   - ros2-distro-mutex 0.22.* lyrical_*
   - ros2-ros-workspace
   - ros2-rosidl-core-runtime
+  - libstdcxx >=16
+  - libgcc >=16
   - __glibc >=2.28,<3.0.a0
-  - libstdcxx >=15
-  - libgcc >=15
   - python_abi 3.14.* *_cp314
-  - numpy >=1.25,<3
   - ros2-distro-mutex >=0.22.0,<0.23.0a0
+  - numpy >=1.25,<3
   license: Apache-2.0
-  size: 92969
-  timestamp: 1796952121228
+  size: 93131
+  timestamp: 1797397943754
 - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-shape-msgs-5.9.4-np2py314h53a0733_101.conda
   subdir: linux-64
   sha256: 36c649d43f2b1fcb25caf309a362b60d29a95b0dcfa9a27592a807a8326a7eb4
@@ -1406,25 +1406,25 @@ packages:
   license: Apache-2.0
   size: 149371
   timestamp: 1796952121235
-- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-statistics-msgs-2.4.5-np2py314h53a0733_101.conda
+- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-statistics-msgs-2.4.5-np2py314hf11b1ed_102.conda
   subdir: linux-64
-  sha256: d2bd0d675790d7f715b751fa3be8e80eaf0aa591a592e3d098805f88eb3c8f37
-  md5: 4dc0bd31ec7bd3ce3d30484369b65f54
+  sha256: f340433422a7c900bc893d2daf52a0355a15c6537cbec5428b493cb769a44232
+  md5: e6b2da42cb94df3c95e64d92c6fbdabc
   depends:
   - python
   - ros2-builtin-interfaces
   - ros2-distro-mutex 0.22.* lyrical_*
   - ros2-ros-workspace
   - ros2-rosidl-default-runtime
-  - libstdcxx >=15
-  - libgcc >=15
   - __glibc >=2.28,<3.0.a0
-  - python_abi 3.14.* *_cp314
+  - libstdcxx >=16
+  - libgcc >=16
   - ros2-distro-mutex >=0.22.0,<0.23.0a0
+  - python_abi 3.14.* *_cp314
   - numpy >=1.25,<3
   license: Apache-2.0
-  size: 131418
-  timestamp: 1796952121243
+  size: 133972
+  timestamp: 1797397943768
 - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-std-msgs-5.9.4-np2py314h53a0733_101.conda
   subdir: linux-64
   sha256: 7b6b0a1969588427d62e05a423808e9200fe4f1e6cf01bab60753e21df364f12
@@ -1503,43 +1503,43 @@ packages:
   license: Apache-2.0
   size: 178370
   timestamp: 1796952121295
-- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-type-description-interfaces-2.4.5-np2py314h53a0733_101.conda
+- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-type-description-interfaces-2.4.5-np2py314hf11b1ed_102.conda
   subdir: linux-64
-  sha256: b85098899c4ccf0e826c091f77cb7fcd3ea16cbfee636acd75f0106721df0906
-  md5: 86a45c4cfac510882c22d76d8c317aec
+  sha256: 5fcdd9846c157534d29ab6ae5b6de938d8ab37bb58a4d71451c0187b79695d04
+  md5: d309c8b4b286f6fc5a1525b23ffa58c6
   depends:
   - python
   - ros2-distro-mutex 0.22.* lyrical_*
   - ros2-ros-workspace
   - ros2-rosidl-core-runtime
   - ros2-service-msgs
+  - libstdcxx >=16
+  - libgcc >=16
   - __glibc >=2.28,<3.0.a0
-  - libstdcxx >=15
-  - libgcc >=15
   - python_abi 3.14.* *_cp314
-  - numpy >=1.25,<3
   - ros2-distro-mutex >=0.22.0,<0.23.0a0
+  - numpy >=1.25,<3
   license: Apache-2.0
-  size: 297896
-  timestamp: 1796952121302
-- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-unique-identifier-msgs-2.8.1-np2py314h53a0733_101.conda
+  size: 304405
+  timestamp: 1797397943823
+- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-unique-identifier-msgs-2.8.1-np2py314hf11b1ed_102.conda
   subdir: linux-64
-  sha256: 10051791e264c4913e8f8dbffb7f8d56dd208e83aea8548d48a8bb91b9b773c5
-  md5: a654613c625f60509970de6c8eac9e7f
+  sha256: a773c8e42254d3ffeed93961b7284768d9f83bd97ea47f6d330ad49a16e65fe6
+  md5: 84cae064995161595014ffb25b781977
   depends:
   - python
   - ros2-distro-mutex 0.22.* lyrical_*
   - ros2-ros-workspace
   - ros2-rosidl-core-runtime
-  - libgcc >=15
-  - libstdcxx >=15
+  - libstdcxx >=16
+  - libgcc >=16
   - __glibc >=2.28,<3.0.a0
-  - ros2-distro-mutex >=0.22.0,<0.23.0a0
   - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.22.0,<0.23.0a0
   - python_abi 3.14.* *_cp314
   license: BSD-3-Clause
-  size: 84472
-  timestamp: 1796952121309
+  size: 84582
+  timestamp: 1797397943830
 - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-visualization-msgs-5.9.4-np2py314h53a0733_101.conda
   subdir: linux-64
   sha256: df3d5944e656f7fca543149064c579f0ea225b6f04d9955cc322f36395dddedd
@@ -1582,10 +1582,10 @@ packages:
   license: Apache-2.0
   size: 27092
   timestamp: 1796952121324
-- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-action-msgs-2.4.5-np2py314h36e155a_101.conda
+- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-action-msgs-2.4.5-np2py314hd5366fc_102.conda
   subdir: linux-aarch64
-  sha256: 298f82436462dc7596d33b6d1dcc47e8632380f454edb1a342f889137e0b3a03
-  md5: 204350b206762f8e0e4933371f952559
+  sha256: ae83dcdcca4023dd3c16e64f19ff32ab6442daad0d63dd2a53dacfb10b099de4
+  md5: e889b98f9011d238a26567ead75f8aa6
   depends:
   - python
   - ros2-builtin-interfaces
@@ -1594,52 +1594,52 @@ packages:
   - ros2-rosidl-core-runtime
   - ros2-service-msgs
   - ros2-unique-identifier-msgs
-  - libstdcxx >=15
-  - libgcc >=15
+  - libgcc >=16
   - __glibc >=2.28,<3.0.a0
+  - libstdcxx >=16
   - ros2-distro-mutex >=0.22.0,<0.23.0a0
   - numpy >=1.25,<3
   - python_abi 3.14.* *_cp314
   license: Apache-2.0
-  size: 186300
-  timestamp: 1796952117761
-- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-builtin-interfaces-2.4.5-np2py314h36e155a_101.conda
+  size: 185745
+  timestamp: 1797397939463
+- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-builtin-interfaces-2.4.5-np2py314hd5366fc_102.conda
   subdir: linux-aarch64
-  sha256: 6ca6346a21a78a0435f79952463ec06fd1e7f91cb3ffd62ca81a8c00cd81e231
-  md5: 0c081247e3818c7816b1c0efca7aad61
+  sha256: 22c987c26734974a6d3281ebe21444dc2554c6530762ce21aa8e755bcb6c76d7
+  md5: 9e6e0903447da55dcfdca8b0f7f90516
   depends:
   - python
   - ros2-distro-mutex 0.22.* lyrical_*
   - ros2-ros-workspace
   - ros2-rosidl-core-runtime
-  - libstdcxx >=15
-  - libgcc >=15
+  - libstdcxx >=16
+  - libgcc >=16
   - __glibc >=2.28,<3.0.a0
+  - numpy >=1.25,<3
   - ros2-distro-mutex >=0.22.0,<0.23.0a0
   - python_abi 3.14.* *_cp314
-  - numpy >=1.25,<3
   license: Apache-2.0
-  size: 95393
-  timestamp: 1796952117767
-- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-composition-interfaces-2.4.5-np2py314h36e155a_101.conda
+  size: 95188
+  timestamp: 1797397939471
+- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-composition-interfaces-2.4.5-np2py314hd5366fc_102.conda
   subdir: linux-aarch64
-  sha256: 497f42f3f786ca593ef083be46477c350df26ad8bc1a3a801f18efd4b611d7b1
-  md5: 860ede159ac103fe78ea0b00dc89a48c
+  sha256: c252b3e0da94b6d268533b4499941666e241fbbddbeee9da98c24d799450b5d6
+  md5: e17d1f788210c63545631c1cae70414f
   depends:
   - python
   - ros2-distro-mutex 0.22.* lyrical_*
   - ros2-rcl-interfaces
   - ros2-ros-workspace
   - ros2-rosidl-default-runtime
-  - libgcc >=15
+  - libstdcxx >=16
+  - libgcc >=16
   - __glibc >=2.28,<3.0.a0
-  - libstdcxx >=15
+  - ros2-distro-mutex >=0.22.0,<0.23.0a0
   - python_abi 3.14.* *_cp314
   - numpy >=1.25,<3
-  - ros2-distro-mutex >=0.22.0,<0.23.0a0
   license: Apache-2.0
-  size: 272659
-  timestamp: 1796952117773
+  size: 274847
+  timestamp: 1797397939479
 - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-diagnostic-msgs-5.9.4-np2py314h36e155a_101.conda
   subdir: linux-aarch64
   sha256: d2a14302cf00ed51897e68a7008d4c289897a7df0ae7fb2027b30ed169fcd134
@@ -1661,24 +1661,24 @@ packages:
   license: Apache-2.0
   size: 261723
   timestamp: 1796952117785
-- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-example-interfaces-0.14.1-np2py314h36e155a_101.conda
+- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-example-interfaces-0.14.1-np2py314hd5366fc_102.conda
   subdir: linux-aarch64
-  sha256: 22223fa2220177eedea38b2b2bf7981e1eb4d5aaed66a7a4b457314d4c134208
-  md5: 684d3bbfe9f98901e3e67825072f6e53
+  sha256: e723f05489e349b80a35ee03bc5d6f127adc66cd0aad74795f26e59b565b062b
+  md5: 5c1a606c6469bd677518ad7ffc0c2cef
   depends:
   - python
   - ros2-distro-mutex 0.22.* lyrical_*
   - ros2-ros-workspace
   - ros2-rosidl-default-runtime
+  - libgcc >=16
+  - libstdcxx >=16
   - __glibc >=2.28,<3.0.a0
-  - libstdcxx >=15
-  - libgcc >=15
   - ros2-distro-mutex >=0.22.0,<0.23.0a0
   - numpy >=1.25,<3
   - python_abi 3.14.* *_cp314
   license: Apache-2.0
-  size: 634818
-  timestamp: 1796952117792
+  size: 653225
+  timestamp: 1797397939502
 - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-geometry-msgs-5.9.4-np2py314h36e155a_101.conda
   subdir: linux-aarch64
   sha256: 2f7ef3749fad82f8fbb48cf52deda5d871f303ab40020ac631c001b66fbb04a9
@@ -1721,10 +1721,10 @@ packages:
   license: Apache-2.0
   size: 120571
   timestamp: 1796952117849
-- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-lifecycle-msgs-2.4.5-np2py314h36e155a_101.conda
+- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-lifecycle-msgs-2.4.5-np2py314hd5366fc_102.conda
   subdir: linux-aarch64
-  sha256: 52eb011c6f7a4dbd7c039e55a041b4f087b40c0c83271f2d8a69442e7a527798
-  md5: 4a5bf1409fc2aadc683e2aea5dd89adb
+  sha256: 5c1c58a6c36527b3f3e553612ceb3298c2e61c3dd44460e94bcc5d0c20a968fd
+  md5: 4dd4a0d873321022b4407c90e3eae7dd
   depends:
   - python
   - ros2-builtin-interfaces
@@ -1732,14 +1732,14 @@ packages:
   - ros2-ros-workspace
   - ros2-rosidl-default-runtime
   - __glibc >=2.28,<3.0.a0
-  - libgcc >=15
-  - libstdcxx >=15
+  - libstdcxx >=16
+  - libgcc >=16
+  - ros2-distro-mutex >=0.22.0,<0.23.0a0
   - numpy >=1.25,<3
   - python_abi 3.14.* *_cp314
-  - ros2-distro-mutex >=0.22.0,<0.23.0a0
   license: Apache-2.0
-  size: 322652
-  timestamp: 1796952117856
+  size: 322895
+  timestamp: 1797397939581
 - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-nav-msgs-5.9.4-np2py314h36e155a_101.conda
   subdir: linux-aarch64
   sha256: 9d7e797ffffafb0edbc547ab5b688d272f2380a90db8a0120ec019768f6027c4
@@ -1761,25 +1761,25 @@ packages:
   license: Apache-2.0
   size: 408415
   timestamp: 1796952117869
-- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-rcl-interfaces-2.4.5-np2py314h36e155a_101.conda
+- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-rcl-interfaces-2.4.5-np2py314hd5366fc_102.conda
   subdir: linux-aarch64
-  sha256: 13ae8d30832051f7d7cbb6ff232f77f74f87f1ec0c8ae1859e14fd58e8e12452
-  md5: 90062b61f483e007a813c8c84c891a85
+  sha256: e0d9a189cb878877d2dbee7966968492857d0e20696faa099dfcef3abe4dd387
+  md5: b57868064038a32f748cd27a69d9941b
   depends:
   - python
   - ros2-builtin-interfaces
   - ros2-distro-mutex 0.22.* lyrical_*
   - ros2-ros-workspace
   - ros2-rosidl-default-runtime
-  - libgcc >=15
-  - libstdcxx >=15
+  - libstdcxx >=16
+  - libgcc >=16
   - __glibc >=2.28,<3.0.a0
-  - ros2-distro-mutex >=0.22.0,<0.23.0a0
-  - numpy >=1.25,<3
   - python_abi 3.14.* *_cp314
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.22.0,<0.23.0a0
   license: Apache-2.0
-  size: 707751
-  timestamp: 1796952117888
+  size: 719377
+  timestamp: 1797397939621
 - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-rclcpp-32.0.4-np2py314h36e155a_101.conda
   subdir: linux-aarch64
   sha256: 78b410ed05728093743fbd5872c5fb39889fc01e03e1174a38c9df752f2c675a
@@ -1844,10 +1844,10 @@ packages:
   license: Apache-2.0 OR BSD-3-Clause
   size: 409949
   timestamp: 1796952117909
-- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-rosgraph-msgs-2.4.5-np2py314h36e155a_101.conda
+- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-rosgraph-msgs-2.4.5-np2py314hd5366fc_102.conda
   subdir: linux-aarch64
-  sha256: b454380bb67d3bbe0132940c240d295a6f891bb474af78993f6a7cd65e0c5f3d
-  md5: 24159b5b24f70bfd1d264b2d0ecea6d7
+  sha256: c82afe925111594ac043bef2a732ca2a183ae3f2df94010b231ba6a08aeab754
+  md5: c264853170ae726c2600214061271683
   depends:
   - python
   - ros2-builtin-interfaces
@@ -1855,19 +1855,19 @@ packages:
   - ros2-rcl-interfaces
   - ros2-ros-workspace
   - ros2-rosidl-default-runtime
-  - libstdcxx >=15
-  - libgcc >=15
   - __glibc >=2.28,<3.0.a0
+  - libgcc >=16
+  - libstdcxx >=16
   - python_abi 3.14.* *_cp314
   - ros2-distro-mutex >=0.22.0,<0.23.0a0
   - numpy >=1.25,<3
   license: Apache-2.0
-  size: 299087
-  timestamp: 1796952117922
-- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-rosidl-core-generators-0.4.3-np2py314h36e155a_101.conda
+  size: 297889
+  timestamp: 1797397939663
+- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-rosidl-core-generators-0.4.3-np2py314hd5366fc_102.conda
   subdir: linux-aarch64
-  sha256: b8a2fdfd54717c074c5daf1aae3f4509510fd5a9e2518bbe170d6b2cf14fb571
-  md5: d4e62cdddafd7094fefc7d1997885fc2
+  sha256: 299823f2c6c645c67368e17a8edb4445eab38e192af6fc5a2834f45dba2ae505
+  md5: 53f0b8b062e90336656d031c67d815fe
   depends:
   - python
   - ros2-ament-cmake-core
@@ -1887,19 +1887,19 @@ packages:
   - ros2-rosidl-typesupport-fastrtps-cpp
   - ros2-rosidl-typesupport-introspection-c
   - ros2-rosidl-typesupport-introspection-cpp
-  - libstdcxx >=15
-  - libgcc >=15
   - __glibc >=2.28,<3.0.a0
+  - libgcc >=16
+  - libstdcxx >=16
+  - numpy >=1.25,<3
   - python_abi 3.14.* *_cp314
   - ros2-distro-mutex >=0.22.0,<0.23.0a0
-  - numpy >=1.25,<3
   license: Apache-2.0
-  size: 35608
-  timestamp: 1796952117929
-- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-rosidl-generator-mypy-0.2.1-np2py314h36e155a_101.conda
+  size: 35320
+  timestamp: 1797397939671
+- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-rosidl-generator-mypy-0.2.1-np2py314hd5366fc_102.conda
   subdir: linux-aarch64
-  sha256: 059b337cf35e142821f41540a6795cdcd053342c69a450231f67d4f527cd8352
-  md5: b20566762f57c799f705b5ffd5ba7d58
+  sha256: b482b2f40987c1a6eecf0033b579b8cbba75cb9a8f2ac89d55b4c3dbb328b704
+  md5: 57ce5da3ca750a3bc6ddadaabdc286a8
   depends:
   - python
   - ros2-ament-cmake
@@ -1910,19 +1910,19 @@ packages:
   - ros2-rosidl-generator-py
   - ros2-rosidl-parser
   - ros2-rosidl-pycommon
-  - libgcc >=15
+  - libstdcxx >=16
+  - libgcc >=16
   - __glibc >=2.28,<3.0.a0
-  - libstdcxx >=15
-  - ros2-distro-mutex >=0.22.0,<0.23.0a0
   - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.22.0,<0.23.0a0
   - python_abi 3.14.* *_cp314
   license: Apache-2.0
-  size: 47251
-  timestamp: 1796952117935
-- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-rosidl-generator-pydantic-1.4.1-np2py314h36e155a_101.conda
+  size: 46902
+  timestamp: 1797397939679
+- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-rosidl-generator-pydantic-1.4.1-np2py314hd5366fc_102.conda
   subdir: linux-aarch64
-  sha256: 461aebc59c1d6817f5c8d2ea8be42c4ea27c6fb64c24912d7410fb712ea19493
-  md5: 020a5bd27b636cafaf4f1645d1b25cce
+  sha256: a6cc595d1259c6a5a887f71d34872d7309c98f04c2f80e93ea201bae76383c05
+  md5: 24df0d9290f3d81cfab25b50ec3f1e80
   depends:
   - pydantic
   - python
@@ -1934,15 +1934,15 @@ packages:
   - ros2-rosidl-generator-py
   - ros2-rosidl-parser
   - ros2-rosidl-pycommon
+  - libstdcxx >=16
+  - libgcc >=16
   - __glibc >=2.28,<3.0.a0
-  - libstdcxx >=15
-  - libgcc >=15
-  - ros2-distro-mutex >=0.22.0,<0.23.0a0
-  - numpy >=1.25,<3
   - python_abi 3.14.* *_cp314
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.22.0,<0.23.0a0
   license: Apache-2.0
-  size: 56200
-  timestamp: 1797397018409
+  size: 56175
+  timestamp: 1797397939687
 - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-sensor-msgs-5.9.4-np2py314h36e155a_101.conda
   subdir: linux-aarch64
   sha256: 20d47ce495790d42233d68ed522c9fde221d6420278b831c7e6c3f53c2165785
@@ -1964,25 +1964,25 @@ packages:
   license: Apache-2.0
   size: 719853
   timestamp: 1796952117955
-- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-service-msgs-2.4.5-np2py314h36e155a_101.conda
+- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-service-msgs-2.4.5-np2py314hd5366fc_102.conda
   subdir: linux-aarch64
-  sha256: 22694f65da47a774d77371c1ff66025ca8d0283da79d4df7af9a0d3822d5a306
-  md5: f623830accf74218dda2467f2a8d9a33
+  sha256: 05a541b1e7a9178858349ecab9c33b6102f6c818c88a1fe463402927c05e7205
+  md5: 9846f055f406ec87db282778d1df3856
   depends:
   - python
   - ros2-builtin-interfaces
   - ros2-distro-mutex 0.22.* lyrical_*
   - ros2-ros-workspace
   - ros2-rosidl-core-runtime
-  - libstdcxx >=15
-  - libgcc >=15
+  - libstdcxx >=16
+  - libgcc >=16
   - __glibc >=2.28,<3.0.a0
+  - python_abi 3.14.* *_cp314
   - numpy >=1.25,<3
   - ros2-distro-mutex >=0.22.0,<0.23.0a0
-  - python_abi 3.14.* *_cp314
   license: Apache-2.0
-  size: 96582
-  timestamp: 1796952117961
+  size: 96316
+  timestamp: 1797397939711
 - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-shape-msgs-5.9.4-np2py314h36e155a_101.conda
   subdir: linux-aarch64
   sha256: 2d6c1f1a2f8cd19a0077efe8f37255108fa67cc14f87a1007bee1b0c9fc781ab
@@ -2002,25 +2002,25 @@ packages:
   license: Apache-2.0
   size: 156927
   timestamp: 1796952117968
-- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-statistics-msgs-2.4.5-np2py314h36e155a_101.conda
+- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-statistics-msgs-2.4.5-np2py314hd5366fc_102.conda
   subdir: linux-aarch64
-  sha256: 781494208c79be242640b36a12718234780233d3aa9af8cc16bd8ad4aa42ad0e
-  md5: b3fa9cd1a997c0ffde1e3cb31f407936
+  sha256: 267a78f8b991cf861385d899fb933ae0e00c68fc9ea004353512995bcdc92102
+  md5: 4d3ebad7c161c2f419de96c326631973
   depends:
   - python
   - ros2-builtin-interfaces
   - ros2-distro-mutex 0.22.* lyrical_*
   - ros2-ros-workspace
   - ros2-rosidl-default-runtime
+  - libgcc >=16
+  - libstdcxx >=16
   - __glibc >=2.28,<3.0.a0
-  - libgcc >=15
-  - libstdcxx >=15
-  - numpy >=1.25,<3
   - ros2-distro-mutex >=0.22.0,<0.23.0a0
   - python_abi 3.14.* *_cp314
+  - numpy >=1.25,<3
   license: Apache-2.0
-  size: 135528
-  timestamp: 1796952117974
+  size: 136025
+  timestamp: 1797397939727
 - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-std-msgs-5.9.4-np2py314h36e155a_101.conda
   subdir: linux-aarch64
   sha256: cd4804f02bf2ade331765e5137be47f8b28aa8a847111f698c6ac192adf942af
@@ -2099,43 +2099,43 @@ packages:
   license: Apache-2.0
   size: 184054
   timestamp: 1796952118020
-- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-type-description-interfaces-2.4.5-np2py314h36e155a_101.conda
+- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-type-description-interfaces-2.4.5-np2py314hd5366fc_102.conda
   subdir: linux-aarch64
-  sha256: 4d5919ef19536f6a3e2c340698fc3d5567dc2e406c0ea27fc600770892703c0a
-  md5: 9e6010d25c5c3f416628e269a72e502c
+  sha256: 2914495fb9aea1822fc63be07243e68cd30b4acf112b3a3e913d9acbf313245d
+  md5: 5295aff189780bc292fcebcfcd6c0927
   depends:
   - python
   - ros2-distro-mutex 0.22.* lyrical_*
   - ros2-ros-workspace
   - ros2-rosidl-core-runtime
   - ros2-service-msgs
-  - libstdcxx >=15
-  - libgcc >=15
+  - libgcc >=16
   - __glibc >=2.28,<3.0.a0
-  - ros2-distro-mutex >=0.22.0,<0.23.0a0
+  - libstdcxx >=16
   - numpy >=1.25,<3
   - python_abi 3.14.* *_cp314
+  - ros2-distro-mutex >=0.22.0,<0.23.0a0
   license: Apache-2.0
-  size: 298260
-  timestamp: 1796952118027
-- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-unique-identifier-msgs-2.8.1-np2py314h36e155a_101.conda
+  size: 299383
+  timestamp: 1797397939792
+- conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-unique-identifier-msgs-2.8.1-np2py314hd5366fc_102.conda
   subdir: linux-aarch64
-  sha256: 998780f0f181deb0b16ef588e5660d2d372823a2f8ef56045656f453eb65e433
-  md5: 05f538bfc405fe63cfb4b86de0cf4cc1
+  sha256: ec47e6aadd6cc342195acadcf95caad2c9a7ab1eb9c947897c47e1ece051fe51
+  md5: ff869a8d58493c83ba8761abf31a9406
   depends:
   - python
   - ros2-distro-mutex 0.22.* lyrical_*
   - ros2-ros-workspace
   - ros2-rosidl-core-runtime
-  - libgcc >=15
-  - libstdcxx >=15
+  - libgcc >=16
+  - libstdcxx >=16
   - __glibc >=2.28,<3.0.a0
+  - ros2-distro-mutex >=0.22.0,<0.23.0a0
   - numpy >=1.25,<3
   - python_abi 3.14.* *_cp314
-  - ros2-distro-mutex >=0.22.0,<0.23.0a0
   license: BSD-3-Clause
-  size: 88089
-  timestamp: 1796952118033
+  size: 87827
+  timestamp: 1797397939800
 - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-visualization-msgs-5.9.4-np2py314h36e155a_101.conda
   subdir: linux-aarch64
   sha256: 0df4988daa6a1fb2e6aadfb6341f993b79bb990a80ddff248effe6f1321905a6
@@ -2202,17 +2202,17 @@ packages:
   license: MIT
   size: 2989
   timestamp: 1796351907744
-- conda: az://stgrcondachannel.blob.core.windows.net/general/noarch/ros2-dev-tools-meta-0.2.6-h206fecc_4.conda
+- conda: az://stgrcondachannel.blob.core.windows.net/general/noarch/ros2-dev-tools-meta-0.2.6-ha4c911f_5.conda
   subdir: noarch
-  sha256: a4eb8b7647732e0ec4c85542650e87bf3801c51bee88a31efa1eb395aae4fba8
-  md5: 87c8c1e331085abc9305ca0d8f640543
+  sha256: 1ebf7815d456f6a00af70eeaf0c72381b2c4ba3d86c96c510d1f20f591fc8c7b
+  md5: b1afc758991d768b6b2b5011a6bf730e
   depends:
   - ros2-distro-mutex 0.22.* lyrical_*
   - ros2-ros-base
   - setuptools <80
   - colcon-common-extensions
-  - gcc_linux-64 15.2.*
-  - gxx_linux-64 15.2.*
+  - gcc_linux-64 16.*
+  - gxx_linux-64 16.*
   - cmake
   - ninja
   - make
@@ -2220,8 +2220,8 @@ packages:
   - pytest >=7,<8
   - mold-linker
   license: LicenseRef-Greenroom-Proprietary
-  size: 3481
-  timestamp: 1796952121017
+  size: 3550
+  timestamp: 1797397939486
 - conda: https://prefix.dev/conda-forge/linux-64/_openmp_mutex-4.5-20_gnu.conda
   build_number: 20
   sha256: 1dd3fffd892081df9726d7eb7e0dea6198962ba775bd88842135a4ddb4deb3c9
@@ -2703,37 +2703,37 @@ packages:
     - fribidi >=1.0.18,<2.0a0
   size: 64767
   timestamp: 1793323486599
-- conda: https://prefix.dev/conda-forge/linux-64/gcc_impl_linux-64-15.2.0-h8ddf172_20.conda
-  sha256: 8e5725dfd8dfb4df6b78252abca52e29c778862900714d38aed6328144da229b
-  md5: 2b360e802262428a5e21312b3c95fffb
+- conda: https://prefix.dev/conda-forge/linux-64/gcc_impl_linux-64-16.2.0-hf10c6be_8.conda
+  sha256: 97dd3be3f384285e965cc174c7b420b50f6130ee3596169e1a413838593df766
+  md5: a3adbc24fa7016b40b45d1f7c31fb95b
   depends:
   - binutils_impl_linux-64 >=2.46.1
-  - libgcc >=15.2.0
-  - libgcc-devel_linux-64 15.2.0 hcc6f6b0_120
-  - libgomp >=15.2.0
-  - libsanitizer 15.2.0 h984fb3e_20
-  - libstdcxx >=15.2.0
-  - libstdcxx-devel_linux-64 15.2.0 hd446a21_120
+  - libgcc >=16.2.0
+  - libgcc-devel_linux-64 16.2.0 he3ce08f_108
+  - libgomp >=16.2.0
+  - libsanitizer 16.2.0 h3048135_8
+  - libstdcxx >=16.2.0
+  - libstdcxx-devel_linux-64 16.2.0 h86e191b_108
   - sysroot_linux-64
   license: GPL-3.0-only WITH GCC-exception-3.1
   license_family: GPL
   run_exports: {}
-  size: 81311910
-  timestamp: 1784923892134
-- conda: https://prefix.dev/conda-forge/linux-64/gcc_linux-64-15.2.0-h7be306e_28.conda
-  sha256: 57e7204cf78133f34b20c3e8aabf360db22a0a25b190823ce74cce25c4fefc88
-  md5: 1947dad907c82aef51f4e102ed42fbdd
+  size: 86642847
+  timestamp: 1797027037215
+- conda: https://prefix.dev/conda-forge/linux-64/gcc_linux-64-16.2.0-h0ab548f_4.conda
+  sha256: 59c8811ac725d12882984b9f46961eeb6ad71eb46ee4827df3068fca614426d9
+  md5: 2888e44d60dc46c7adf725a54616f531
   depends:
-  - gcc_impl_linux-64 15.2.0.*
+  - gcc_impl_linux-64 16.2.0.*
   - binutils_linux-64
   - sysroot_linux-64
   license: BSD-3-Clause
   license_family: BSD
   run_exports:
     strong:
-    - libgcc >=15
-  size: 29394
-  timestamp: 1785174991052
+    - libgcc >=16
+  size: 29937
+  timestamp: 1794973490583
 - conda: https://prefix.dev/conda-forge/linux-64/gdk-pixbuf-2.44.8-he37c42e_4.conda
   sha256: aab954771c322e156de5dde28a253df590f80fdc4dab699358a3d07a565b5e1c
   md5: 7830ef3198bc92f547cde3a70b776fc9
@@ -2919,35 +2919,35 @@ packages:
     - gts >=0.7.6,<0.8.0a0
   size: 313973
   timestamp: 1794841587889
-- conda: https://prefix.dev/conda-forge/linux-64/gxx_impl_linux-64-15.2.0-he8f701c_20.conda
-  sha256: 4cfbde34c89ad1707ebd240b0ba705aae912de9ba24792d2a0e2872c1d9fce2a
-  md5: 8541ee94f1d03791333d6341b65436a2
+- conda: https://prefix.dev/conda-forge/linux-64/gxx_impl_linux-64-16.2.0-h0d273dc_8.conda
+  sha256: 5b33c15e50de16f54e1ccc0235920670182cff1ce81823f0b54869cb2680f209
+  md5: b2459181a603444f44b20e114742d270
   depends:
-  - gcc_impl_linux-64 15.2.0 h8ddf172_20
-  - libstdcxx-devel_linux-64 15.2.0 hd446a21_120
+  - gcc_impl_linux-64 16.2.0 hf10c6be_8
+  - libstdcxx-devel_linux-64 16.2.0 h86e191b_108
   - sysroot_linux-64
   - tzdata
   license: GPL-3.0-only WITH GCC-exception-3.1
   license_family: GPL
   run_exports: {}
-  size: 15603218
-  timestamp: 1784924072148
-- conda: https://prefix.dev/conda-forge/linux-64/gxx_linux-64-15.2.0-h71fc77c_28.conda
-  sha256: 2090221d24cc477d73d2a0e667fb395520e5a2222af1371d157fc70a96e385ec
-  md5: e110dfbcd087ae679df62975fcde1abc
+  size: 16988038
+  timestamp: 1797027202545
+- conda: https://prefix.dev/conda-forge/linux-64/gxx_linux-64-16.2.0-h223162a_4.conda
+  sha256: 8c0bd8b59dbbc0e5c3acb62e80c5de774e094fb6051e0b97422736b73dec83f8
+  md5: da103ced41615a38f2aefeb3673c48ee
   depends:
-  - gxx_impl_linux-64 15.2.0.*
-  - gcc_linux-64 ==15.2.0 h7be306e_28
+  - gxx_impl_linux-64 16.2.0.*
+  - gcc_linux-64 ==16.2.0 h0ab548f_4
   - binutils_linux-64
   - sysroot_linux-64
   license: BSD-3-Clause
   license_family: BSD
   run_exports:
     strong:
-    - libstdcxx >=15
-    - libgcc >=15
-  size: 27880
-  timestamp: 1785174991052
+    - libstdcxx >=16
+    - libgcc >=16
+  size: 28339
+  timestamp: 1794973490583
 - conda: https://prefix.dev/conda-forge/linux-64/hicolor-icon-theme-0.17-hfc2019e_4.conda
   sha256: 3eadfa497feb83b48e115383468d756b0637bdd3db7c93d8880c3a68e5f63c68
   md5: bd55e24a51101bcdc51e2c7c8850b333
@@ -3739,20 +3739,20 @@ packages:
     - librsvg >=2.62.4,<3.0a0
   size: 4692221
   timestamp: 1790276295756
-- conda: https://prefix.dev/conda-forge/linux-64/libsanitizer-15.2.0-h984fb3e_20.conda
-  sha256: d7b184884d924154c2ffb924e188be93d5922096e3754d11a26277d99a8f3943
-  md5: fd805662ef1211d7a54d98fd4efb130b
+- conda: https://prefix.dev/conda-forge/linux-64/libsanitizer-16.2.0-h3048135_8.conda
+  sha256: cbc6f774985afe581ab5d0571f29068a020e1c62c657bc045b9a8e8cd641dfac
+  md5: a6f5661375c42c71174497e7b677da6b
   depends:
   - __glibc >=2.17,<3.0.a0
-  - libgcc >=15.2.0
-  - libstdcxx >=15.2.0
+  - libgcc >=16.2.0
+  - libstdcxx >=16.2.0
   license: GPL-3.0-only WITH GCC-exception-3.1
   license_family: GPL
   run_exports:
     weak:
-    - libsanitizer 15.2.0
-  size: 7403387
-  timestamp: 1784923843022
+    - libsanitizer 16.2.0
+  size: 8337424
+  timestamp: 1797026998569
 - conda: https://prefix.dev/conda-forge/linux-64/libsqlite-3.55.0-h0737f62_100.conda
   sha256: bd0b15ef6da53c7ab1e762a19ed5ac97b24e25bc6034d5f13c011444fb375b23
   md5: 58aa278e4b324ff08a42ddb01ced45bd
@@ -5351,42 +5351,42 @@ packages:
     - fribidi >=1.0.18,<2.0a0
   size: 65841
   timestamp: 1793323474852
-- conda: https://prefix.dev/conda-forge/linux-aarch64/gcc_impl_linux-64-15.2.0-hfceb03e_20.conda
-  sha256: 9204d4d3037261bf2bfb3befa8468d87e5e561110bbce85308d269e2d9f7ffb6
-  md5: a7e6de5a1253603aac77d490db67557d
+- conda: https://prefix.dev/conda-forge/linux-aarch64/gcc_impl_linux-64-16.2.0-hb1a61d1_8.conda
+  sha256: 86caafdd5b058874d8382196dfaa28d783db1bb4720e2579ac841c26c618ebb2
+  md5: 30f225152326ebef78e5179dd404bfaa
   depends:
   - binutils_impl_linux-64 >=2.46.1
-  - libgcc-devel_linux-64 15.2.0 hec7bb82_20
-  - libstdcxx-devel_linux-64 15.2.0 h8244040_20
+  - libgcc-devel_linux-64 16.2.0 h8e1b7a3_8
+  - libstdcxx-devel_linux-64 16.2.0 hce0dde5_8
   - sysroot_linux-64
   license: GPL-3.0-only WITH GCC-exception-3.1
   license_family: GPL
   run_exports: {}
-  size: 87337603
-  timestamp: 1784923282918
-- conda: https://prefix.dev/conda-forge/linux-aarch64/gcc_impl_linux-aarch64-15.2.0-h1b30f02_20.conda
-  sha256: 53e517f5461484ad6be0bfe030936dcbb6af094eb9dde59e5bf2f54202a1ae18
-  md5: 7646327195d4a8953bca6a4cd7aea547
+  size: 93840053
+  timestamp: 1797026116078
+- conda: https://prefix.dev/conda-forge/linux-aarch64/gcc_impl_linux-aarch64-16.2.0-h309c576_8.conda
+  sha256: 23f036c0a5317b3b77b5d06f56ab903dc442efa6c12890b86f8609f364df2077
+  md5: 185da4c95aa8a81a4bf8ed8a51aa6eaf
   depends:
   - binutils_impl_linux-aarch64 >=2.46.1
-  - libgcc >=15.2.0
-  - libgcc-devel_linux-aarch64 15.2.0 h55c397f_120
-  - libgomp >=15.2.0
-  - libsanitizer 15.2.0 h100e905_20
-  - libstdcxx >=15.2.0
-  - libstdcxx-devel_linux-aarch64 15.2.0 ha7b1723_120
+  - libgcc >=16.2.0
+  - libgcc-devel_linux-aarch64 16.2.0 hc0c2482_108
+  - libgomp >=16.2.0
+  - libsanitizer 16.2.0 h73cac2c_8
+  - libstdcxx >=16.2.0
+  - libstdcxx-devel_linux-aarch64 16.2.0 h082e5f6_108
   - sysroot_linux-aarch64
   license: GPL-3.0-only WITH GCC-exception-3.1
   license_family: GPL
   run_exports: {}
-  size: 72723060
-  timestamp: 1784923938130
-- conda: https://prefix.dev/conda-forge/linux-aarch64/gcc_linux-64-15.2.0-hcaa0a3e_28.conda
-  sha256: db703165a4fd9e0a8657cbc8ea63bb3da8d50e2a932b0051d298c93a05eaa298
-  md5: d85d83349806abb823a0df318662b569
+  size: 76788869
+  timestamp: 1797026695233
+- conda: https://prefix.dev/conda-forge/linux-aarch64/gcc_linux-64-16.2.0-h8097bd3_4.conda
+  sha256: f8cf1dc3d485640d2630efd9dd68c1258f846810134ce1eb21e20366f5635b4d
+  md5: aa257ca35fee0d5a283d4ed097bc30f3
   depends:
-  - gcc_impl_linux-aarch64 15.2.0.*
-  - gcc_impl_linux-64 15.2.0.*
+  - gcc_impl_linux-aarch64 16.2.0.*
+  - gcc_impl_linux-64 16.2.0.*
   - binutils_linux-64
   - sysroot_linux-aarch64
   - sysroot_linux-64
@@ -5394,9 +5394,9 @@ packages:
   license_family: BSD
   run_exports:
     strong:
-    - libgcc >=15
-  size: 29182
-  timestamp: 1785174997827
+    - libgcc >=16
+  size: 29719
+  timestamp: 1794973418236
 - conda: https://prefix.dev/conda-forge/linux-aarch64/gdk-pixbuf-2.44.8-h1aafd37_4.conda
   sha256: 237f26dca406d0fe646cf5f68b315136f74351bf06c620b1f83adc97301802bf
   md5: 0c294fbaafdec296b8e1c927fdb95916
@@ -5574,49 +5574,49 @@ packages:
     - gts >=0.7.6,<0.8.0a0
   size: 305008
   timestamp: 1794841559943
-- conda: https://prefix.dev/conda-forge/linux-aarch64/gxx_impl_linux-64-15.2.0-h7f7de3f_20.conda
-  sha256: 185141628e1d031ee2af7596432ea19b020f085d16af002460474dcb5d865508
-  md5: 2d781a8dfae498ab9c5082d3de2c95f8
+- conda: https://prefix.dev/conda-forge/linux-aarch64/gxx_impl_linux-64-16.2.0-he2f0eaf_8.conda
+  sha256: 4f5d1463f3817a3af272835c816d556cca36c240b732b29ef5bdd2a5ad64f609
+  md5: a1ee19a97c24244f01408db5ab2dcfee
   depends:
-  - gcc_impl_linux-64 15.2.0 hfceb03e_20
-  - libstdcxx-devel_linux-64 15.2.0 h8244040_20
+  - gcc_impl_linux-64 16.2.0 hb1a61d1_8
+  - libstdcxx-devel_linux-64 16.2.0 hce0dde5_8
   - sysroot_linux-64
   - tzdata
   license: GPL-3.0-only WITH GCC-exception-3.1
   license_family: GPL
   run_exports: {}
-  size: 14975753
-  timestamp: 1784923439434
-- conda: https://prefix.dev/conda-forge/linux-aarch64/gxx_impl_linux-aarch64-15.2.0-h4ddc44f_20.conda
-  sha256: 968b5e10ade8be3c48bb63a0404c2859ed1b519e295c26378e0871f587852e6a
-  md5: eae2bb95585d61a92144c0c85860337f
+  size: 15866365
+  timestamp: 1797026262553
+- conda: https://prefix.dev/conda-forge/linux-aarch64/gxx_impl_linux-aarch64-16.2.0-h1e3c31f_8.conda
+  sha256: f9f4be9cc2ca44df6b683f6528f801882fa722290ba02ce3d8e6f73eef50de32
+  md5: 7403953867c209c3f335c2faa52a3407
   depends:
-  - gcc_impl_linux-aarch64 15.2.0 h1b30f02_20
-  - libstdcxx-devel_linux-aarch64 15.2.0 ha7b1723_120
+  - gcc_impl_linux-aarch64 16.2.0 h309c576_8
+  - libstdcxx-devel_linux-aarch64 16.2.0 h082e5f6_108
   - sysroot_linux-aarch64
   - tzdata
   license: GPL-3.0-only WITH GCC-exception-3.1
   license_family: GPL
   run_exports: {}
-  size: 14645472
-  timestamp: 1784924117625
-- conda: https://prefix.dev/conda-forge/linux-aarch64/gxx_linux-64-15.2.0-h1f3741e_28.conda
-  sha256: 7933501bdec6927a51b84f686fa3495450dbb9a64015af3e82db09df3b46e2b8
-  md5: 1eca0cc6de0adb7dab0d972aba8514cd
+  size: 15611865
+  timestamp: 1797026871225
+- conda: https://prefix.dev/conda-forge/linux-aarch64/gxx_linux-64-16.2.0-h78b355a_4.conda
+  sha256: f3477400d3d72f7d62d0096d157f2befbc28620bb1fdbdd99658899947bbb7f8
+  md5: 01818dc0b2421f95aaf11dea3c73cdbb
   depends:
-  - gxx_impl_linux-aarch64 15.2.0.*
-  - gxx_impl_linux-64 15.2.0.*
-  - gcc_linux-64 ==15.2.0 hcaa0a3e_28
+  - gxx_impl_linux-aarch64 16.2.0.*
+  - gxx_impl_linux-64 16.2.0.*
+  - gcc_linux-64 ==16.2.0 h8097bd3_4
   - binutils_linux-64
   - sysroot_linux-64
   license: BSD-3-Clause
   license_family: BSD
   run_exports:
     strong:
-    - libstdcxx >=15
-    - libgcc >=15
-  size: 27688
-  timestamp: 1785174997827
+    - libstdcxx >=16
+    - libgcc >=16
+  size: 28151
+  timestamp: 1794973418236
 - conda: https://prefix.dev/conda-forge/linux-aarch64/hicolor-icon-theme-0.17-h22914b5_4.conda
   sha256: 8d3d293b8ba9bc0c7a7788ff815b22b0652d33d4930a77b14420a8b2269904d1
   md5: a62b236492faedd00545e3cfac3b2860
@@ -6368,19 +6368,19 @@ packages:
     - librsvg >=2.62.4,<3.0a0
   size: 4653958
   timestamp: 1790276638452
-- conda: https://prefix.dev/conda-forge/linux-aarch64/libsanitizer-15.2.0-h100e905_20.conda
-  sha256: b4853ea543e5daaa1f3595ee2bf0a5f35aee558c9751b4232c0f8e686bf0a1a7
-  md5: be4c3908f12fd5fd530cbeb32a5f044b
+- conda: https://prefix.dev/conda-forge/linux-aarch64/libsanitizer-16.2.0-h73cac2c_8.conda
+  sha256: db8e52dcecdad560c5194ad857d613d327eb963bbde347142f829a63ac0049e2
+  md5: 8e5e679a0a9be712b362ccb13bcad9ac
   depends:
-  - libgcc >=15.2.0
-  - libstdcxx >=15.2.0
+  - libgcc >=16.2.0
+  - libstdcxx >=16.2.0
   license: GPL-3.0-only WITH GCC-exception-3.1
   license_family: GPL
   run_exports:
     weak:
-    - libsanitizer 15.2.0
-  size: 7578540
-  timestamp: 1784923890843
+    - libsanitizer 16.2.0
+  size: 7968199
+  timestamp: 1797026657120
 - conda: https://prefix.dev/conda-forge/linux-aarch64/libsqlite-3.55.0-hd26f1b6_100.conda
   sha256: d885468db8b35c5961bcf348faf873c340ecaaddce49e14d0b8f2adc38d9d953
   md5: ef90cb7f68ac28e9dab3cc95937f928e
@@ -8046,66 +8046,66 @@ packages:
   run_exports: {}
   size: 86134
   timestamp: 1725742423890
-- conda: https://prefix.dev/conda-forge/noarch/libgcc-devel_linux-64-15.2.0-hcc6f6b0_120.conda
-  sha256: a57003c6ea0d7464d06f1e37ac3832faa0578b48e51896c896d83eda01c83d04
-  md5: c2d79cd96c64647ada04757c41803c87
+- conda: https://prefix.dev/conda-forge/noarch/libgcc-devel_linux-64-16.2.0-h8e1b7a3_8.conda
+  sha256: 1ff6542de2add4891b031ccc41380af7b367c7711f4bf3547ba644f68ba8df18
+  md5: 165db34d3620909c839a6b5f13e98705
   depends:
   - __unix
   license: GPL-3.0-only WITH GCC-exception-3.1
   license_family: GPL
   run_exports: {}
-  size: 3085810
-  timestamp: 1784923656707
-- conda: https://prefix.dev/conda-forge/noarch/libgcc-devel_linux-64-15.2.0-hec7bb82_20.conda
-  sha256: d12e83f7e489fe61de1b362707aad5d850c3146dba1dbaa6034b076cd0ad8d32
-  md5: eec9e2c9ce12f3ee324ce55798337f74
+  size: 3098812
+  timestamp: 1797026066597
+- conda: https://prefix.dev/conda-forge/noarch/libgcc-devel_linux-64-16.2.0-he3ce08f_108.conda
+  sha256: 05da5d4cb10fda2b6e4d3d41f21f6fa582cdeed28da12e336af42cbd4c74ace6
+  md5: b854fe9708f58d2a2090cadd91e67d78
   depends:
   - __unix
   license: GPL-3.0-only WITH GCC-exception-3.1
   license_family: GPL
   run_exports: {}
-  size: 3088009
-  timestamp: 1784923222307
-- conda: https://prefix.dev/conda-forge/noarch/libgcc-devel_linux-aarch64-15.2.0-h55c397f_120.conda
-  sha256: b2e5a22b327c991efcf069353ba1de18badfdca5d53fb4011ef30de0a143e915
-  md5: 73a1b0647516d9424a74a67da7f4cdef
+  size: 3098943
+  timestamp: 1797026914713
+- conda: https://prefix.dev/conda-forge/noarch/libgcc-devel_linux-aarch64-16.2.0-hc0c2482_108.conda
+  sha256: acbb57e3eb434474a5f78b9009bb46a21760d452e9ed2c62fe6ea0b73b84fe14
+  md5: d3e4ef02b0b32ba7b7e306de7eab9efe
   depends:
   - __unix
   license: GPL-3.0-only WITH GCC-exception-3.1
   license_family: GPL
   run_exports: {}
-  size: 2378489
-  timestamp: 1784923762361
-- conda: https://prefix.dev/conda-forge/noarch/libstdcxx-devel_linux-64-15.2.0-h8244040_20.conda
-  sha256: 99f91cecf810d401a53f332b99ef14db0658649dd52ba5c3010bfb366d8fe640
-  md5: 19f89f0acb07dc61457f06d1a0a59e87
+  size: 2367608
+  timestamp: 1797026566886
+- conda: https://prefix.dev/conda-forge/noarch/libstdcxx-devel_linux-64-16.2.0-h86e191b_108.conda
+  sha256: bc78a44eca969548faaf9b3390e0efc55e55324508f5b5ac7ffa88ede020d58e
+  md5: 2ec8724a443ca48b59e3cda424c11b84
   depends:
   - __unix
   license: GPL-3.0-only WITH GCC-exception-3.1
   license_family: GPL
   run_exports: {}
-  size: 20765303
-  timestamp: 1784923232632
-- conda: https://prefix.dev/conda-forge/noarch/libstdcxx-devel_linux-64-15.2.0-hd446a21_120.conda
-  sha256: 3cabbd98a31d584517c9d8588f5a5b32b49d9898bcce379f41f6138d5af6d6be
-  md5: 05a8304d2ab5aa21c7144a114596f669
+  size: 22492897
+  timestamp: 1797026930375
+- conda: https://prefix.dev/conda-forge/noarch/libstdcxx-devel_linux-64-16.2.0-hce0dde5_8.conda
+  sha256: da2a8691119251e82184e1bd1e6bd6cc7193c53a611b125520a50c03667235e9
+  md5: c00d88431d210528569041c5873aa404
   depends:
   - __unix
   license: GPL-3.0-only WITH GCC-exception-3.1
   license_family: GPL
   run_exports: {}
-  size: 20731561
-  timestamp: 1784923742656
-- conda: https://prefix.dev/conda-forge/noarch/libstdcxx-devel_linux-aarch64-15.2.0-ha7b1723_120.conda
-  sha256: aca7fb3c02b2faa6e117e3a544452a5e53b1fd9b000749a6061218df2f14be48
-  md5: 7bfd92e7fb0bbef6c4270b030a990c57
+  size: 22992574
+  timestamp: 1797026074670
+- conda: https://prefix.dev/conda-forge/noarch/libstdcxx-devel_linux-aarch64-16.2.0-h082e5f6_108.conda
+  sha256: ca1856e290f9375c7748f48a16dd74599001f6d04644a12cfd86721f050b9870
+  md5: cddda9094de7cc1b77a43b97e22124ae
   depends:
   - __unix
   license: GPL-3.0-only WITH GCC-exception-3.1
   license_family: GPL
   run_exports: {}
-  size: 16924700
-  timestamp: 1784923785578
+  size: 19585985
+  timestamp: 1797026581541
 - conda: https://prefix.dev/conda-forge/noarch/mccabe-0.7.0-pyhd8ed1ab_1.conda
   sha256: 9b0037171dad0100f0296699a11ae7d355237b55f42f9094aebc0f41512d96a1
   md5: 827064ddfe0de2917fb29f1da4f8f533
