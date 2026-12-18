@@ -17,7 +17,7 @@ def write_file(
     dest_path = Path(context.perform_substitution(dest_path))
 
     if dest_path.exists() and not overwrite:
-        launch.logging.get_logger("launch.user").warn(f"File {dest_path} exists, not overwriting")
+        launch.logging.get_logger("launch.user").warning(f"File {dest_path} exists, not overwriting")
         return
 
     dest_path.write_text(contents)

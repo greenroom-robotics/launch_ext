@@ -3,6 +3,7 @@ from typing import Callable
 from threading import Thread
 
 import rclpy
+from rclpy.experimental import EventsExecutor
 from rclpy.node import Node
 from launch import LaunchService, LaunchDescription
 from example_interfaces.srv import Trigger
@@ -93,7 +94,7 @@ def launch_with_restart_trigger(
                 trigger_name=trigger_name,
                 shared_state=shared_state,
             )
-            rclpy.spin(node)
+            rclpy.spin(node, executor=EventsExecutor())
         except KeyboardInterrupt:
             pass
         except ExternalShutdownException:
