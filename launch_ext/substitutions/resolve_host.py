@@ -23,7 +23,7 @@ class ResolveHost(Substitution):
             try:
                 ip = socket.getaddrinfo(self.__host, None, socket.AF_INET)[0][4][0]
             except socket.gaierror as e:
-                self.__logger.warn(f"Failed to resolve host '{self.__host}': {e}")
+                self.__logger.warning(f"Failed to resolve host '{self.__host}': {e}")
 
         self.__logger.info(f"Resolved {self.__host} to {ip}")
         return ip
