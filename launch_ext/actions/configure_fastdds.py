@@ -24,6 +24,7 @@ from launch_ext.substitutions import (
     ResolveHost,
     get_fastdds_default_profile_env_var,
 )
+from launch_ext.substitutions.fastdds_env_var import FASTDDS_2_DISTROS
 
 
 class FastDDSProfileSubstitution(Substitution):
@@ -58,7 +59,8 @@ class FastDDSProfileSubstitution(Substitution):
             discovery_server_ip=discovery_server_ip,
             launch_log_dir=launch_log_dir,
             interfaces=interfaces,
-            ros_distro=os.environ.get("ROS_DISTRO", "kilted"),
+            ros_distro=os.environ.get("ROS_DISTRO"),
+            fastdds_2_distros=FASTDDS_2_DISTROS,
         )
 
     def describe(self):

@@ -17,8 +17,8 @@
             <transport_descriptor>
                 <transport_id>udp_transport</transport_id>
                 <type>UDPv4</type>
-                {% if ros_distro == "kilted" %}
-                <!-- FastDDS 3.x (kilted) uses interfaces/allowlist -->
+                {% if ros_distro not in fastdds_2_distros %}
+                <!-- FastDDS 3.x (kilted and newer) uses interfaces/allowlist -->
                 <interfaces>
                     <allowlist>
                         <!-- The loopback interface is always allowed for DS metatraffic -->
@@ -29,7 +29,7 @@
                     </allowlist>
                 </interfaces>
                 {% else %}
-                <!-- Older FastDDS 2.x (iron) uses interfaceWhiteList -->
+                <!-- Older FastDDS 2.x (jazzy and older) uses interfaceWhiteList -->
                 <interfaceWhiteList>
                     <address>127.0.0.1</address>
                     {% for iface in external_interfaces %}
@@ -64,7 +64,7 @@
                         <discoveryProtocol>SERVER</discoveryProtocol>
                         {% if external_discovery_servers %}
                         <discoveryServersList>
-                            {% if ros_distro == "kilted" %}
+                            {% if ros_distro not in fastdds_2_distros %}
                             {% for ep in external_discovery_servers %}
                             <locator>
                                 <udpv4>
@@ -132,7 +132,7 @@
                     <discovery_config>
                         <discoveryProtocol>SUPER_CLIENT</discoveryProtocol>
                         <discoveryServersList>
-                            {% if ros_distro == "kilted" %}
+                            {% if ros_distro not in fastdds_2_distros %}
                             <locator>
                                 <udpv4>
                                     <address>{{ local_discovery_server.address }}</address>

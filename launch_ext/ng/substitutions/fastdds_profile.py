@@ -3,6 +3,7 @@ from launch.substitution import Substitution
 from launch.substitutions import PathJoinSubstitution, LaunchLogDir
 from launch_ros.substitutions import FindPackageShare
 
+from ...substitutions.fastdds_env_var import FASTDDS_2_DISTROS
 from ...substitutions.resolve_host import ResolveHost
 from ...substitutions.ros_distro import ROSDistro
 
@@ -45,6 +46,7 @@ class FastDDSProfile(Substitution):
             "shm_large_segment": self.shm_large_segment,
             "domain_id": self.domain_id,
             "ros_distro": ROSDistro(),
+            "fastdds_2_distros": FASTDDS_2_DISTROS,
             "launch_log_dir": LaunchLogDir(),
         }
 
