@@ -4,6 +4,7 @@ Extended functionality for ROS 2 launch system providing additional actions, sub
 
 ### Supported Distros
 - Kilted
+- Lyrical
 
 ## Table of Contents
 

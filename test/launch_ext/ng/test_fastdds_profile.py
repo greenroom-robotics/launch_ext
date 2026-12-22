@@ -17,13 +17,14 @@ import pytest
 from launch import LaunchContext
 from launch_ext.ng.substitutions import FastDDSProfile
 from launch_ext.ng.discovery.middleware_config import IPEndPoint
+from launch_ext.substitutions import get_fastdds_default_profile_env_var
 
 LOCAL_SERVER = IPEndPoint(address="127.0.0.1", port=11811)
 
 
-@pytest.fixture(autouse=True)
-def _pin_ros_distro(monkeypatch):
-    monkeypatch.setenv("ROS_DISTRO", "kilted")
+@pytest.fixture(autouse=True, params=["kilted", "lyrical"])
+def _pin_ros_distro(monkeypatch, request):
+    monkeypatch.setenv("ROS_DISTRO", request.param)
 
 
 def _render(**kwargs):
@@ -79,6 +80,35 @@ def test_external_interfaces_are_resolved_and_rendered():
     xml = _render(discovery_protocol="CLIENT", external_interfaces=["127.0.0.1"])
     # ResolveHost("127.0.0.1") -> "127.0.0.1", which appears as an allowed interface.
     assert '<interface name="127.0.0.1"' in xml
+
+
+@pytest.mark.parametrize("protocol", ["CLIENT", "SERVER"])
+def test_xml_format_follows_fastdds_version(monkeypatch, protocol):
+    kwargs = {
+        "discovery_protocol": protocol,
+        "external_discovery_servers": [IPEndPoint(address="127.0.0.1", port=12000)],
+    }
+    xml = _render(**kwargs)
+    assert "<allowlist>" in xml
+    assert "RemoteServer" not in xml
+
+    monkeypatch.setenv("ROS_DISTRO", "jazzy")
+    xml = _render(**kwargs)
+    assert "<interfaceWhiteList>" in xml
+    assert "<RemoteServer" in xml
+
+
+@pytest.mark.parametrize(
+    "distro, expected",
+    [
+        ("jazzy", "FASTRTPS_DEFAULT_PROFILES_FILE"),
+        ("kilted", "FASTDDS_DEFAULT_PROFILES_FILE"),
+        ("lyrical", "FASTDDS_DEFAULT_PROFILES_FILE"),
+    ],
+)
+def test_env_var_follows_fastdds_version(monkeypatch, distro, expected):
+    monkeypatch.setenv("ROS_DISTRO", distro)
+    assert get_fastdds_default_profile_env_var() == expected
 
 
 def test_describe():

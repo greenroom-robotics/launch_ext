@@ -27,9 +27,9 @@ from launch import LaunchContext
 from launch_ext.actions.configure_fastdds import FastDDSProfileSubstitution
 
 
-@pytest.fixture(autouse=True)
-def _pin_ros_distro(monkeypatch):
-    monkeypatch.setenv("ROS_DISTRO", "kilted")
+@pytest.fixture(autouse=True, params=["kilted", "lyrical"])
+def _pin_ros_distro(monkeypatch, request):
+    monkeypatch.setenv("ROS_DISTRO", request.param)
 
 
 def _render(**kwargs):
@@ -95,12 +95,14 @@ def test_simple_protocol_has_no_discovery_server_block():
 def test_allowed_interfaces_are_resolved_and_rendered():
     xml = _render(discovery_protocol="CLIENT", allowed_interfaces=["127.0.0.1"])
     # ResolveHost("127.0.0.1") -> "127.0.0.1", which appears as an allowed
-    # interface in the kilted allowlist form.
+    # interface in the Fast DDS 3.x allowlist form.
     assert '<interface name="127.0.0.1"' in xml
+    assert "RemoteServer" not in xml
 
 
-def test_non_kilted_uses_remote_server_and_interface_whitelist(monkeypatch):
-    monkeypatch.setenv("ROS_DISTRO", "iron")
+@pytest.mark.parametrize("distro", ["iron", "jazzy"])
+def test_fastdds_2_uses_remote_server_and_interface_whitelist(monkeypatch, distro):
+    monkeypatch.setenv("ROS_DISTRO", distro)
     xml = _render(discovery_protocol="CLIENT", allowed_interfaces=["127.0.0.1"])
     assert 'RemoteServer prefix="44.53.00.5f.45.50.52.4f.53.49.4d.41"' in xml
     assert "<interfaceWhiteList>" in xml
